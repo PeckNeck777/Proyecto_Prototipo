@@ -14,20 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Molle S. Ight
-    portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
     line: "Mizu\u2026 te conozco desde que eramos ni\xF1as\u2026 tanto Prima Donna
       como yo\u2026 sabemos que muy en el fondo est\xE1s preguntando de manera obligada "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: " AH\u2026 me atrapaste\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Molle S. Ight
-    portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+    portrait: {fileID: 21300000, guid: 95ab289553541ba4081123bde8f8e730, type: 3}
     line: "\xBFQuieres hablar de dinosaurios mejor? "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "\xA1Me ofender\xEDa si no lo hici\xE9ramos! "
     voiceClip: {fileID: 0}
   opciones: []

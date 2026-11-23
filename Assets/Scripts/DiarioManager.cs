@@ -12,6 +12,8 @@ public class DiarioManager : MonoBehaviour
     [SerializeField] GameObject paginaActual;
     [SerializeField] AudioSource pagona;
     [SerializeField] AudioClip actu;
+    [SerializeField] PlayerController player;
+    [SerializeField] PhoneUI phone;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,6 +40,18 @@ public class DiarioManager : MonoBehaviour
         diarioAbierto = !diarioAbierto;
         diaroGeneral.SetActive(diarioAbierto);
         entriesDiario.SetActive(diarioAbierto);
+
+        if(diarioAbierto)
+        {
+            player.enabled = false;
+            phone.enabled = false;
+        }
+        else
+        {
+            player.enabled = true;
+            phone.enabled = true;
+        }
+       
 
     }
     public void CambiarPaginaBoton()

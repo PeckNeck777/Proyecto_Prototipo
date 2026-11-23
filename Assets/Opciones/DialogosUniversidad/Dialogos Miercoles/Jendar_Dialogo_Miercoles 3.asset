@@ -14,16 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Jendar Less
-    portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+    portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
     line: " Es solo\u2026 que a veces me siento\u2026. \xBFC\xF3mo decirlo? \xBFdesconectado?
       Carajo.. como si mi  mente no me dejara tranquila\u2026 Algo\u2026 atrapado "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "No te preocupes\u2026 estos 5 a\xF1os te he visto salir de peores\u2026  "
     voiceClip: {fileID: 0}
   - spaeker: Jendar Less
-    portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+    portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
     line: "Gracias\u2026 \xA1Se que podr\xE9 con esto! "
     voiceClip: {fileID: 0}
   opciones: []

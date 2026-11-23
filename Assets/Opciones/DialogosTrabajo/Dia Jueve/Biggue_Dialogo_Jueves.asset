@@ -14,31 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Carajo\u2026 debo terminar el reporte\u2026 todas mis tareas\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xBF\xA1Qu\xE9 ser\xE1 de m\xED si no lo hago!? "
     voiceClip: {fileID: 0}
   - spaeker: Biggie Shott
-    portrait: {fileID: 21300000, guid: 7194fc771ae47a04c886a5720f202fd4, type: 3}
+    portrait: {fileID: 21300000, guid: 2896e73b96db0bc429f53077c7f840cc, type: 3}
     line: (Gesto de pulgar hacia arriba)
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "No se que es peor\u2026"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Que ya sepa cual es la frase que dir\xE1\u2026"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "O que escuche su voz en mi mente decirlo\u2026"
     voiceClip: {fileID: 0}
   opciones: []

@@ -14,23 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Mr. Moe Stache
-    portrait: {fileID: 21300000, guid: 751767ecee2ed2f4abc11f4b5945dcdc, type: 3}
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
     line: "Se\xF1orita Mizuki \xBFUsted conoce a Dolores?"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Lastimosamente\u2026 \xBFPor qu\xE9 la pregunta?"
     voiceClip: {fileID: 0}
   - spaeker: Mr. Moe Stache
-    portrait: {fileID: 21300000, guid: 751767ecee2ed2f4abc11f4b5945dcdc, type: 3}
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
     line: "Quisiera saber si ella est\xE1 libre\u2026 \xA1Pero no me atrevo a preguntarle!"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "(Ah\u2026 \xA1\xBFC\xF3mo me met\xED en este l\xEDo!?)"
     voiceClip: {fileID: 0}
   opciones:

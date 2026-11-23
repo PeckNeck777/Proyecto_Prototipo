@@ -30,22 +30,23 @@ public class PhoneUI : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.C))
         {
             ToggleTelefono();
+            ActualizarRellenoActual();
         }
 
-        if (Input.GetKeyDown(KeyCode.V))
-        {
-            Stats.EM += 15;
-            Stats.MS += 20;
-            Stats.VV += 20;
-            ActualizarRellenoActual();
-        }
-        if (Input.GetKeyDown(KeyCode.B))
-        {
-            Stats.EM -= 15;
-            Stats.MS -= 20;
-            Stats.VV -= 20;
-            ActualizarRellenoActual();
-        }
+        //if (Input.GetKeyDown(KeyCode.V))
+        //{
+        //    Stats.EM += 15;
+        //    Stats.MS += 20;
+        //    Stats.VV += 20;
+        //    ActualizarRellenoActual();
+        //}
+        //if (Input.GetKeyDown(KeyCode.B))
+        //{
+        //    Stats.EM -= 15;
+        //    Stats.MS -= 20;
+        //    Stats.VV -= 20;
+        //    ActualizarRellenoActual();
+        //}
 
     }
 

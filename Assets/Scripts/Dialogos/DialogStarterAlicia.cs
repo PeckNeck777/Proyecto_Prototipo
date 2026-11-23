@@ -20,6 +20,20 @@ public class DialogStarterAlicia : MonoBehaviour
     [SerializeField]
     bool interacted = false;
 
+    [SerializeField]
+    int voluntadDate = 0;
+    [SerializeField]
+    int mascaraDate = 0;
+    [SerializeField]
+    int energiaDate = 0;
+    [SerializeField]
+    int voluntadNoDate = 0;
+    [SerializeField]
+    int mascaraNoDate = 0;
+    [SerializeField]
+    int energiaNoDate = 0;
+
+
     InputAction interact;
 
     private void Start()
@@ -46,10 +60,25 @@ public class DialogStarterAlicia : MonoBehaviour
                     {
                         DialogManager.instance.BootDialogManager(dialogoAEjectuar);
                         interacted = true;
+
+                        if (Stats.EstadoAlicia == EstadosAlicia.Invitada)
+                        {
+                            Stats.ModificarEM(energiaDate);
+                            Stats.ModificarMS(mascaraDate);
+                            Stats.ModificarVV(voluntadDate);
+                        }
+                        else
+                        {
+                            Stats.ModificarEM(energiaNoDate);
+                            Stats.ModificarMS(mascaraNoDate);
+                            Stats.ModificarVV(voluntadNoDate);
+                        }
+
                     }
 
                     canIntercat = false;
 
+                    
                 }
 
             }

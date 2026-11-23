@@ -14,21 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Filas y filas de escritorios... A veces me pregunto por qu\xE9 mierdas
       el sistema educativo sigue siendo el mismo."
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Mon\xF3tono y aburrido... Y cuando no te memorizas algo, \xA1resulta que
       eres un tremendo imb\xE9cil!"
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "O sea... s\xED, soy una imb\xE9cil... "
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "\xA1Pero no porque no me haya memorizado qu\xE9 mierdas pas\xF3 un octubre
       de 1923 mientras una persona importante se rascaba los huevos!"
+    voiceClip: {fileID: 0}
   opciones: []

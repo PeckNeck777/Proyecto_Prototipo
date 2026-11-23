@@ -14,23 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Dolores D. Cabeza
-    portrait: {fileID: 21300000, guid: 31fef8e781e414844bf58ff9fa7cddd6, type: 3}
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
     line: "Vaya\u2026 pero si es la deprimida\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: " \xA1Mejor que ser una vieja bruja! "
     voiceClip: {fileID: 0}
   - spaeker: Dolores D. Cabeza
-    portrait: {fileID: 21300000, guid: 31fef8e781e414844bf58ff9fa7cddd6, type: 3}
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
     line: "\xA1Te reportare con recursos humanos! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "\xA1H\xC1GALO! \xA1Vuele en su escoba para llegar m\xE1s r\xE1pido!"
     voiceClip: {fileID: 0}
   opciones: []

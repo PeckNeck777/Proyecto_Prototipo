@@ -770,9 +770,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 98107584d44e9e84e9eda169f5462462, type: 3}
+  m_Resource: {fileID: 8300000, guid: 4038d41c11a4bde47aa9ad1a63dd6047, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.327
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -1440,6 +1440,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 606084146}
   m_CullTransparentMesh: 1
+--- !u!1 &636631461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 636631463}
+  - component: {fileID: 636631462}
+  m_Layer: 0
+  m_Name: boron
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &636631462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 636631461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb18437459722064e903954ff5d2c8df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatsBoronChange
+  voluntad: 30
+  mascara: 30
+  energia: 30
+--- !u!4 &636631463
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 636631461}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.24004, y: -0, z: 12.14607}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &715992078
 GameObject:
   m_ObjectHideFlags: 0
@@ -1763,16 +1810,44 @@ PrefabInstance:
     m_TransformParent: {fileID: 1285698860}
     m_Modifications:
     - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1186024655}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 636631462}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ChangeScene
       objectReference: {fileID: 0}
     - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SubirStats
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: StatsBoronChange, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290662911020241761, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7387905456023117463, guid: 656ed545915f52043b26371f00810dbc, type: 3}
       propertyPath: m_Pivot.x
@@ -1870,6 +1945,11 @@ PrefabInstance:
 --- !u!224 &988556860 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7387905456023117463, guid: 656ed545915f52043b26371f00810dbc, type: 3}
+  m_PrefabInstance: {fileID: 988556859}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &988556861 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9193279111701723022, guid: 656ed545915f52043b26371f00810dbc, type: 3}
   m_PrefabInstance: {fileID: 988556859}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1060601950
@@ -2785,9 +2865,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   instrucciones: {fileID: 1744948501}
-  winScreen: {fileID: 0}
+  winScreen: {fileID: 988556861}
   winScreenTrabajo: {fileID: 0}
-  gameOverScreen: {fileID: 0}
+  gameOverScreen: {fileID: 1863316341}
   textoControles: {fileID: 2087926886}
   textoInstrucciones: {fileID: 371364172}
   textoTareaTrabajo: {fileID: 0}
@@ -3494,16 +3574,44 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1186024655}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 636631462}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ChangeScene
       objectReference: {fileID: 0}
     - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: BajarStats
+      objectReference: {fileID: 0}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: StatsBoronChange, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7932832478911832753, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3513,6 +3621,11 @@ PrefabInstance:
 --- !u!224 &1863316340 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 702617305193453552, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
+  m_PrefabInstance: {fileID: 1863316339}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1863316341 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3265937409260339343, guid: a59c4d2feb01048468ed53faf2726884, type: 3}
   m_PrefabInstance: {fileID: 1863316339}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1882904585
@@ -4375,3 +4488,4 @@ SceneRoots:
   - {fileID: 428371652}
   - {fileID: 1060601952}
   - {fileID: 1186024656}
+  - {fileID: 636631463}

@@ -14,17 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
     line: "\xA1Oye! Olvidar\xE9 d\xF3nde dejo las llaves o qu\xE9 d\xEDa es, pero
       los detalles importantes\u2026 esos se me quedan grabados. Y ver que est\xE1s
       emocionada por lo de este fin de semana me alegra el d\xEDa."
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
     line: "\xBFMe recuerdas a qu\xE9 hora nos ve\xEDamos?"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
     line: "(Olvid\xF3 la hora, pero no que le importa. Supongo que es lo \xFAnico
       que necesito.)"
     voiceClip: {fileID: 0}

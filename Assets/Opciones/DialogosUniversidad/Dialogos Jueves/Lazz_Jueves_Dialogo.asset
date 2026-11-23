@@ -14,31 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Lazz Yass
-    portrait: {fileID: 21300000, guid: 4f0626364d2c6334998e79333cac0c9c, type: 3}
+    portrait: {fileID: 21300000, guid: 2d9b4877b4b676640be8d40a92c57a4e, type: 3}
     line: "\xA1Hey\u2026! Mizuki\u2026 mi amiga de toda la- "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "Lazz, no te prestar\xE9 dinero "
     voiceClip: {fileID: 0}
   - spaeker: Lazz Yass
-    portrait: {fileID: 21300000, guid: 4f0626364d2c6334998e79333cac0c9c, type: 3}
+    portrait: {fileID: 21300000, guid: 2d9b4877b4b676640be8d40a92c57a4e, type: 3}
     line: "\xA1No me dejaste terminar! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Lazz Yass
-    portrait: {fileID: 21300000, guid: 4f0626364d2c6334998e79333cac0c9c, type: 3}
+    portrait: {fileID: 21300000, guid: 2d9b4877b4b676640be8d40a92c57a4e, type: 3}
     line: 'Esta bien.. solo nece- '
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "\xA1LAZZ, NO!"
     voiceClip: {fileID: 0}
   opciones: []

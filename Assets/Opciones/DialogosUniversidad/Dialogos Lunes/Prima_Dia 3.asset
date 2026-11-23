@@ -14,27 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: " Nada importante\u2026 quiz\xE1s la invite a salir"
+    voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 6e864c0e74b52b5428d0e26849baae02, type: 3}
     line: ...
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xBFEst\xE1s bien? "
+    voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 757d090a76043c04e80aa12247b90c19, type: 3}
     line: "\xA1Escucha bien, perra! Si algo le llega a pasar o si te retractas\u2026 "
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xA1\xBFQu\xE9?! "
+    voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 757d090a76043c04e80aa12247b90c19, type: 3}
     line: "Si tu no te matas primero, lo hago yo \xA1\xBFENTENDIDO?! "
+    voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: '(Asiente) '
+    voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: b6d83e19bb3388d4ab034427b6e254d6, type: 3}
     line: "Bien\u2026 \xA1Que bien que nos entendamos, cu\xF1ada! "
+    voiceClip: {fileID: 0}
   opciones: []

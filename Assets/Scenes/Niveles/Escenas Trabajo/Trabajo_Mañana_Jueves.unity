@@ -196,7 +196,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -807,7 +807,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 697442333}
+    m_TransformParent: {fileID: 289735022}
     m_Modifications:
     - target: {fileID: 357065274687872603, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_Name
@@ -823,15 +823,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 21cea419b30b4a7469c72fb977e9a0cc, type: 2}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 20.47979
+      value: -497.5946
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00533998
+      value: -56.79584
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 9.772711
+      value: -9.84729
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1478,7 +1478,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -2249,7 +2249,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -2376,7 +2376,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -2901,7 +2901,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -3501,7 +3501,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -3628,7 +3628,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -3755,7 +3755,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 697442333}
+    m_TransformParent: {fileID: 289735022}
     m_Modifications:
     - target: {fileID: 357065274687872603, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_Name
@@ -3771,15 +3771,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 21cea419b30b4a7469c72fb977e9a0cc, type: 2}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 32.829792
+      value: -485.2446
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00533998
+      value: -56.79584
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 12.0927105
+      value: -7.5272903
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4595,7 +4595,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -5416,7 +5416,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -5832,7 +5832,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -5887,6 +5887,42 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &289735021
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 289735022}
+  m_Layer: 0
+  m_Name: TareasFisicas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &289735022
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 289735021}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 490.7244, y: 56.7905, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1602820793}
+  - {fileID: 1505393737}
+  - {fileID: 1575959631}
+  - {fileID: 25786546}
+  - {fileID: 187801760}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &290778158 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6831400060295034197, guid: 79884a52100934b49a2b2ff96cbbaf7b, type: 3}
@@ -6035,7 +6071,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -6951,7 +6987,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -7231,7 +7267,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -7461,10 +7497,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: bc0c79f5d804003499a093c706b92a8c, type: 2}
   dialogSecond: {fileID: 11400000, guid: d606743d44afbc34394c0d61e0979653, type: 2}
-  portrait: {fileID: 21300000, guid: 7194fc771ae47a04c886a5720f202fd4, type: 3}
+  portrait: {fileID: 21300000, guid: 2896e73b96db0bc429f53077c7f840cc, type: 3}
   speakr: Biggie Shott
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 10
 --- !u!65 &358182535
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7687,7 +7726,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: bdee8abf057e16049afb5ab8515b1e2e, type: 3}
+  m_Resource: {fileID: 8300000, guid: f07cd72a2113967448ec79188448fcf3, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.1
   m_Pitch: 1
@@ -7835,10 +7874,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: eb288b75e9aec6142ab1f50f9a3137cf, type: 2}
   dialogSecond: {fileID: 11400000, guid: 3fd43683ab855034981af72469e48940, type: 2}
-  portrait: {fileID: 21300000, guid: 31fef8e781e414844bf58ff9fa7cddd6, type: 3}
+  portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
   speakr: Dolores D. Cabeza
   canIntercat: 0
   interacted: 0
+  voluntad: 15
+  mascara: 0
+  energia: -10
 --- !u!65 &400343162
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9072,7 +9114,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -9203,6 +9245,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9114665656138748820, guid: fbfa3deadb3c42a4ca10bd64a2f7554d, type: 3}
   m_PrefabInstance: {fileID: 1715416515}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &504192900
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 504192902}
+  - component: {fileID: 504192901}
+  m_Layer: 0
+  m_Name: save
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &504192901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 504192900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df129f29458da9a438b88db7629482c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveSystemo
+--- !u!4 &504192902
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 504192900}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 490.7244, y: 56.7905, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &505384070
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9820,7 +9906,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -11648,8 +11734,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.78431374, g: 0.48235294, b: 0.8901961, a: 1}
-  m_Intensity: 1.2
+  m_Color: {r: 0.9764706, g: 0.69803387, b: 0.10196079, a: 1}
+  m_Intensity: 2.7
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -11998,12 +12084,7 @@ Transform:
   m_LocalPosition: {x: -27.35, y: -0, z: -19.62}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1602820793}
-  - {fileID: 1505393737}
-  - {fileID: 1575959631}
-  - {fileID: 25786546}
-  - {fileID: 187801760}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &697592833 stripped
@@ -12308,7 +12389,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -17405,7 +17486,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -17675,7 +17756,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -18732,7 +18813,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -25597,10 +25678,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &876241064
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -25870,7 +25954,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -26045,10 +26129,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &937133634
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -26260,7 +26347,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -27136,7 +27223,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -27518,7 +27605,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -27911,7 +27998,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1f107fd66793a1d4a8418bbca6741a73, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneMan
-  sceneNum: 3
+  sceneNum: 21
 --- !u!1001 &1019511451
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27991,6 +28078,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022462046}
     m_Modifications:
+    - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 716315863}
+    - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarVoluntad
+      objectReference: {fileID: 0}
     - target: {fileID: 2784810120614556820, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -28071,9 +28166,33 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4128320627148262367, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 716315863}
+    - target: {fileID: 4128320627148262367, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarEnergia
+      objectReference: {fileID: 0}
+    - target: {fileID: 4914767157599816896, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_text
+      value: "Jueves|Ma\xF1ana 7 AM"
+      objectReference: {fileID: 0}
     - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Name
       value: Telefono
+      objectReference: {fileID: 0}
+    - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6355256005249303037, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 716315863}
+    - target: {fileID: 6355256005249303037, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarMascara
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28383,7 +28502,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -28529,7 +28648,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 17.25
+  m_fontSize: 16.7
   m_fontSizeBase: 21.12
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -29648,7 +29767,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -35242,7 +35361,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -40964,7 +41083,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -41157,7 +41276,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -46373,7 +46492,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -47084,7 +47203,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -47583,10 +47702,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 6780a5c891df7bc4689a53ee292deaa0, type: 2}
   dialogSecond: {fileID: 11400000, guid: 3fd43683ab855034981af72469e48940, type: 2}
-  portrait: {fileID: 21300000, guid: 751767ecee2ed2f4abc11f4b5945dcdc, type: 3}
+  portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
   speakr: Mr. Moe Stache
   canIntercat: 0
   interacted: 0
+  voluntad: -15
+  mascara: 0
+  energia: 0
 --- !u!4 &1355014834 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7288816506164657790, guid: 50e9d694213653a4e8d1111b9281bbaf, type: 3}
@@ -47797,7 +47919,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -48123,7 +48245,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -48308,10 +48430,16 @@ MonoBehaviour:
   dialogAfter: {fileID: 11400000, guid: d606743d44afbc34394c0d61e0979653, type: 2}
   dialogTalkPending: {fileID: 11400000, guid: 607dd2c36105f6f439723d62164f46b1, type: 2}
   dialogDate: {fileID: 11400000, guid: 16c43fab8ada3864f95580724e5d88f7, type: 2}
-  portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+  portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
   speakr: Alicia Heimer
   canIntercat: 0
   interacted: 0
+  voluntadDate: 20
+  mascaraDate: 20
+  energiaDate: 20
+  voluntadNoDate: 5
+  mascaraNoDate: 5
+  energiaNoDate: 5
 --- !u!1001 &1425022989
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48659,7 +48787,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -48852,7 +48980,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -49142,7 +49270,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -49397,7 +49525,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -49737,7 +49865,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -49803,7 +49931,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 697442333}
+    m_TransformParent: {fileID: 289735022}
     m_Modifications:
     - target: {fileID: 357065274687872603, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_Name
@@ -49819,15 +49947,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 21cea419b30b4a7469c72fb977e9a0cc, type: 2}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 27.16979
+      value: -490.9046
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00533998
+      value: -56.79584
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 9.962711
+      value: -9.6572895
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalRotation.w
@@ -50055,7 +50183,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -50391,7 +50519,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -51291,10 +51419,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &1552522538
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -51422,10 +51553,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &1558791550
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -51652,7 +51786,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -51713,7 +51847,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 697442333}
+    m_TransformParent: {fileID: 289735022}
     m_Modifications:
     - target: {fileID: 357065274687872603, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_Name
@@ -51729,15 +51863,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 21cea419b30b4a7469c72fb977e9a0cc, type: 2}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.58979
+      value: -496.48462
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00533998
+      value: -56.79584
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 12.062711
+      value: -7.55729
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalRotation.w
@@ -52372,7 +52506,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 697442333}
+    m_TransformParent: {fileID: 289735022}
     m_Modifications:
     - target: {fileID: 357065274687872603, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_Name
@@ -52388,15 +52522,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 21cea419b30b4a7469c72fb977e9a0cc, type: 2}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 29.61
+      value: -488.4644
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00533998
+      value: -56.79584
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.8427105
+      value: -11.77729
       objectReference: {fileID: 0}
     - target: {fileID: 3545576553722644490, guid: ab4c001269ce71c4b91a2b67970392ef, type: 3}
       propertyPath: m_LocalRotation.w
@@ -52573,7 +52707,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -54147,7 +54281,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -54909,7 +55043,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -55175,7 +55309,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -55567,7 +55701,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -56209,7 +56343,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -56715,7 +56849,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -58061,7 +58195,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -58377,7 +58511,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3
   m_SpotAngle: 179
@@ -58899,10 +59033,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 2470588945118d54685b973fa1d4348f, type: 2}
   dialogSecond: {fileID: 11400000, guid: 3fd43683ab855034981af72469e48940, type: 2}
-  portrait: {fileID: 21300000, guid: 09e6cc846509ec146bae7b516b5c5301, type: 3}
+  portrait: {fileID: 21300000, guid: a0d8dd10698174e428bf6b0b21f7dca9, type: 3}
   speakr: Jav A.B Ean
   canIntercat: 0
   interacted: 0
+  voluntad: 5
+  mascara: 5
+  energia: 5
 --- !u!1001 &1958238136
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -65908,7 +66045,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 1, g: 0.8235294, b: 0.5803922, a: 1}
+  m_Color: {r: 0.97735846, g: 0.97735846, b: 0.97735846, a: 1}
   m_Intensity: 25.91
   m_Range: 3.01
   m_SpotAngle: 179
@@ -66416,6 +66553,14 @@ PrefabInstance:
       value: DiarioMan
       objectReference: {fileID: 0}
     - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: phone
+      value: 
+      objectReference: {fileID: 716315863}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1322569201}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
       propertyPath: diaroGeneral
       value: 
       objectReference: {fileID: 1026648265}
@@ -66831,3 +66976,5 @@ SceneRoots:
   - {fileID: 2134705452}
   - {fileID: 1042891222}
   - {fileID: 716315864}
+  - {fileID: 289735022}
+  - {fileID: 504192902}

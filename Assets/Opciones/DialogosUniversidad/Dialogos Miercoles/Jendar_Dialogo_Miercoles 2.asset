@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Jendar Less
-    portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+    portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
     line: "S\xED\u2026 no te preocupes\u2026 \xA1Tu Cardenal favorito lo tiene controlado! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "(Se rie un poco) No lo dudo\u2026 "
     voiceClip: {fileID: 0}
   opciones: []

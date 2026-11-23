@@ -14,37 +14,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "\xA1Se\xF1orita Mizuki! \xA1Ya es un minuto tarde! \xBFSe puede saber
       por qu\xE9 la impuntualidad? "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Lamento el retraso\u2026 pero tuve algunos problemas y-"
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "\xA1Nada de excusas! \xBFNo le he dicho que el ser impuntual no la lleva
       a nada bueno? "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xA1Por eso Lazz est\xE1 igual de jodido que hace 5 a\xF1os! "
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "\xA1Exacto! Solo quiero que- "
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: ...!
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "Mejor sigamos con la clase\u2026 "
     voiceClip: {fileID: 0}
   opciones:

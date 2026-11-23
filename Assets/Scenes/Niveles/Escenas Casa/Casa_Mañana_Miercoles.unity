@@ -941,10 +941,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!1001 &84218948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1376,8 +1379,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.78431374, g: 0.48235294, b: 0.8901961, a: 1}
-  m_Intensity: 1.2
+  m_Color: {r: 0.79607844, g: 0.34509805, b: 0.9529412, a: 1}
+  m_Intensity: 2.7
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1867,7 +1870,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d28b9f07ae3d213479a7c289e07bd438, type: 3}
+  m_Resource: {fileID: 8300000, guid: 30efe80427284b64ebc96cb0bdf5a6e2, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.1
   m_Pitch: 1
@@ -2206,10 +2209,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!4 &221522079 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2794526605632241556, guid: da98436df934c134f9ac93e84185fb84, type: 3}
@@ -3369,10 +3375,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!1001 &313390533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5164,10 +5173,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!1001 &475934907
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6551,10 +6563,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!33 &623069517
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -7457,10 +7472,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!1 &743507875
 GameObject:
   m_ObjectHideFlags: 0
@@ -7682,9 +7700,9 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1764291532}
   - {fileID: 300106682}
   - {fileID: 1489753371}
+  - {fileID: 1764291532}
   - {fileID: 1651357224}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -11323,10 +11341,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!33 &1245618511
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -14394,6 +14415,14 @@ PrefabInstance:
       value: DiarioMan
       objectReference: {fileID: 0}
     - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: phone
+      value: 
+      objectReference: {fileID: 1089306164}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 20749406}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
       propertyPath: diaroGeneral
       value: 
       objectReference: {fileID: 1651357223}
@@ -15596,6 +15625,10 @@ PrefabInstance:
     - target: {fileID: 4489491610842687620, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4914767157599816896, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_text
+      value: "Mier|Ma\xF1ana 5 AM"
       objectReference: {fileID: 0}
     - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Name
@@ -17890,12 +17923,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
+  dialog: {fileID: 11400000, guid: 1031a8089fdbc4446b808486fcb50f01, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!33 &2079260898
 MeshFilter:
   m_ObjectHideFlags: 0

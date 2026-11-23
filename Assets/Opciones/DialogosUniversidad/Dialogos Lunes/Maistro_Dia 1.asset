@@ -14,30 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "J\xF3venes \xA1Presten atenci\xF3n que esto viene en el examen! Bueno\u2026
       todos menos Lazz! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "(Carajo\u2026 con esa estatura y la postura tan r\xEDgida\u2026 solo falta
       que se vista como maestro de los 70 y lleve un puro) "
     voiceClip: {fileID: 0}
   - spaeker: Maestro Logan Niza
-    portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+    portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
     line: "Entonces\u2026 como les iba diciendo\u2026! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: " (Mierda\u2026 si lo llamo Maistro Longaniza de seguro me expulsa de la
       carrera\u2026)"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "(...pero ganas no me faltan\u2026)"
     voiceClip: {fileID: 0}
   opciones:

@@ -168,10 +168,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 08dcd1765d2a3e84fac1749c69dddf5d, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &8044663
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -615,10 +618,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: facfae2d06c0be642b6209ccd2ad06e3, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &80876281
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1178,10 +1184,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 59c92c7e0044a7d4c89ab76cd272e2a7, type: 2}
   dialogSecond: {fileID: 11400000, guid: 59c92c7e0044a7d4c89ab76cd272e2a7, type: 2}
-  portrait: {fileID: 21300000, guid: 31c7bdf4c59771145b41354d826d2009, type: 3}
+  portrait: {fileID: 21300000, guid: 8f6513ed9e69319469507a6da8f194dc, type: 3}
   speakr: Maestro Logan Niza
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!1001 &109168848
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1293,10 +1302,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: eadaf06dc9c671c489bbea0b24c0002b, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &116701645
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1895,6 +1907,132 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7405235075765228569, guid: 1e6bd969ef9050044828c8e208cdaf97, type: 3}
   m_PrefabInstance: {fileID: 1760127009}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &194898502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 194898507}
+  - component: {fileID: 194898506}
+  - component: {fileID: 194898505}
+  - component: {fileID: 194898504}
+  - component: {fileID: 194898503}
+  m_Layer: 0
+  m_Name: sa
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &194898503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194898502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f107fd66793a1d4a8418bbca6741a73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneMan
+  sceneNum: 15
+--- !u!65 &194898504
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194898502}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &194898505
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194898502}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &194898506
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194898502}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &194898507
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194898502}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.45, y: -0.04, z: 10.82}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &195334411
 GameObject:
   m_ObjectHideFlags: 0
@@ -2989,10 +3127,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: f20edfae9e154724fb551037cbb28391, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &312827085
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4635,10 +4776,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: df1c9516c7d67294683b7424f92e87fe, type: 2}
   dialogSecond: {fileID: 11400000, guid: 84a15d70307b51f4e88cdc763b89ceca, type: 2}
-  portrait: {fileID: 21300000, guid: 4f0626364d2c6334998e79333cac0c9c, type: 3}
+  portrait: {fileID: 21300000, guid: 2d9b4877b4b676640be8d40a92c57a4e, type: 3}
   speakr: Lazz Yass
   canIntercat: 0
   interacted: 0
+  voluntad: -5
+  mascara: -5
+  energia: -5
 --- !u!1001 &448639728
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9138,10 +9282,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 08dcd1765d2a3e84fac1749c69dddf5d, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &863304173
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10152,6 +10299,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1162456841}
     m_Modifications:
+    - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 552708340}
+    - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarVoluntad
+      objectReference: {fileID: 0}
     - target: {fileID: 2784810120614556820, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -10232,9 +10387,33 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4128320627148262367, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 552708340}
+    - target: {fileID: 4128320627148262367, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarEnergia
+      objectReference: {fileID: 0}
+    - target: {fileID: 4914767157599816896, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_text
+      value: Jueves|Tarde 5 PM
+      objectReference: {fileID: 0}
     - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Name
       value: Telefono
+      objectReference: {fileID: 0}
+    - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6355256005249303037, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 552708340}
+    - target: {fileID: 6355256005249303037, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MostrarMascara
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10641,6 +10820,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: DiarioMan
       objectReference: {fileID: 0}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: phone
+      value: 
+      objectReference: {fileID: 552708340}
+    - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1142485241}
     - target: {fileID: 2002992553459063313, guid: deebb669952eac148b6cd796c7a66d95, type: 3}
       propertyPath: diaroGeneral
       value: 
@@ -12708,10 +12895,16 @@ MonoBehaviour:
   dialogAfter: {fileID: 11400000, guid: 84a15d70307b51f4e88cdc763b89ceca, type: 2}
   dialogTalkPending: {fileID: 11400000, guid: 5de81a9e87eaa7f4c9c823a69a174422, type: 2}
   dialogDate: {fileID: 11400000, guid: 06f491e32c1bec0448cfcf637f4ec6cd, type: 2}
-  portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+  portrait: {fileID: 21300000, guid: 6e864c0e74b52b5428d0e26849baae02, type: 3}
   speakr: Prima Donna
   canIntercat: 0
   interacted: 0
+  voluntadDate: 10
+  mascaraDate: 10
+  energiaDate: 10
+  voluntadNoDate: -5
+  mascaraNoDate: -5
+  energiaNoDate: -5
 --- !u!1 &1261297969
 GameObject:
   m_ObjectHideFlags: 0
@@ -13749,9 +13942,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 49717af1cedfdd0468328026beac59b1, type: 3}
+  m_Resource: {fileID: 8300000, guid: cf9ee3775a557d44882f3938753f7064, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.05
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -17187,10 +17380,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 76152b8c2d8974c49a9b3633e9c1c233, type: 2}
   dialogSecond: {fileID: 0}
-  portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+  portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
   interacted: 0
+  voluntad: 0
+  mascara: 0
+  energia: 0
 --- !u!65 &1680390944
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17394,10 +17590,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: bcd5b6e69f476cf4bb44541ebbf692a2, type: 2}
   dialogSecond: {fileID: 11400000, guid: 84a15d70307b51f4e88cdc763b89ceca, type: 2}
-  portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+  portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
   speakr: Jendar Less
   canIntercat: 0
   interacted: 0
+  voluntad: 10
+  mascara: 0
+  energia: 5
 --- !u!1 &1692679105
 GameObject:
   m_ObjectHideFlags: 0
@@ -18559,8 +18758,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.78431374, g: 0.48235294, b: 0.8901961, a: 1}
-  m_Intensity: 1.14
+  m_Color: {r: 0.20784314, g: 0.5568628, b: 1, a: 1}
+  m_Intensity: 2.7
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -20762,10 +20961,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
   dialog: {fileID: 11400000, guid: 11c8c6247624df14cb36b3e0c64c87ab, type: 2}
   dialogSecond: {fileID: 11400000, guid: 84a15d70307b51f4e88cdc763b89ceca, type: 2}
-  portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+  portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
   speakr: Molle S. Ight
   canIntercat: 0
   interacted: 0
+  voluntad: 10
+  mascara: 10
+  energia: 10
 --- !u!4 &2117786413 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7405235075765228569, guid: 1e6bd969ef9050044828c8e208cdaf97, type: 3}
@@ -21145,3 +21347,4 @@ SceneRoots:
   - {fileID: 998325676}
   - {fileID: 552708341}
   - {fileID: 313494361}
+  - {fileID: 194898507}

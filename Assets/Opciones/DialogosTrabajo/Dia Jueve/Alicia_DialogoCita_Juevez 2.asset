@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
     line: "\xA1La cita! No te preocupes..."
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
     line: "Podr\xE9 tener mala memoria..."
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
     line: "Pero \xBFpara ti? Nunca..."
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
     line: "(\xA1Mierda... cada d\xEDa me enamora m\xE1s!)"
     voiceClip: {fileID: 0}
   opciones: []

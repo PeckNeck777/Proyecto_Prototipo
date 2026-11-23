@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Molle S. Ight
-    portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
     line: "Y t\xFA a m\xED\u2026 quien diria\u2026 una ciega\u2026 una autista\u2026
       una combinaci\xF3n rara \xBFNo crees? "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "\xBFRara? \xBFNormal? \xBFQu\xE9 es normal en este mundo al d\xEDa de
       hoy? "
     voiceClip: {fileID: 0}

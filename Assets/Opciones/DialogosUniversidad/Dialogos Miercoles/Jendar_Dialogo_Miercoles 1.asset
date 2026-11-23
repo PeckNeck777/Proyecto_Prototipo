@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Jendar Less
-    portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+    portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xBFTodo bien? Te noto m\xE1s callado que de costumbre\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Jendar Less
-    portrait: {fileID: 21300000, guid: 50f22e9babf93c846be501466ed38614, type: 3}
+    portrait: {fileID: 21300000, guid: c7e3fb6c627a593499c8ac0a5ee5035e, type: 3}
     line: "Ah\u2026 no solo estoy distra\xEDda.. "
     voiceClip: {fileID: 0}
   opciones:

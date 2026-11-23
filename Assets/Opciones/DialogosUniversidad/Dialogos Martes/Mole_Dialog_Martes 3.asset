@@ -14,20 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Molle S. Ight
-    portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
     line: "\xBFUn flan? "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
     line: "No me juzgues\u2026 \xA1pero son deliciosos! "
     voiceClip: {fileID: 0}
   - spaeker: Molle S. Ight
-    portrait: {fileID: 21300000, guid: 3fd2f0cd1a99de6438154747a456671d, type: 3}
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
     line: "Alg\xFAn d\xEDa lo har\xE9\u2026 y con alg\xFAn d\xEDa\u2026 me refiero
       a meses "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "Ay\u2026 tan ciega y tan mala\u2026 \xA1Que cruel "
     voiceClip: {fileID: 0}
   opciones: []

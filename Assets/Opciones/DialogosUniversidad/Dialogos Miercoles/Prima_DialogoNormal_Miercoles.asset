@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: b6d83e19bb3388d4ab034427b6e254d6, type: 3}
     line: "\xA1Qu\xE9 d\xEDa tan perfecto! Si algo brilla m\xE1s que el sol\u2026
       \xA1De seguro ser\xEDa yo y nadie m\xE1s!"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: "\xBFNo estar\xEDas ardiendo a m\xE1s de 5,500 grados?"
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 6e864c0e74b52b5428d0e26849baae02, type: 3}
     line: "Cielo, yo ya soy ardiente\u2026 un peque\xF1o ajuste en la temperatura\u2026
       no cambiar\xEDa nada."
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
     line: "Mierda\u2026 quisiera tener esa confianza\u2026"
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 6e864c0e74b52b5428d0e26849baae02, type: 3}
     line: "Consigue un sentido de la moda\u2026 y luego me hablas \xBFS\xED?"
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 757d090a76043c04e80aa12247b90c19, type: 3}
     line: "Oh, por cierto, deja de merodear tanto cerca de Alicia. No querr\xE1s
       contagiarle esa vibra de \"lunes por la ma\xF1ana\" que cargas."
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
     line: "(Mierda\u2026 odio a esta insoportable)"
     voiceClip: {fileID: 0}
   opciones: []

@@ -14,31 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
     line: "\xA1Mizuki! Ya casi es viernes"
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
     line: "Eso creo\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
     line: "\xBFSabes\u2026 d\xF3nde dej\xE9 los reportes? No los encuentro\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Ya los entregaste\u2026 la semana pasada "
     voiceClip: {fileID: 0}
   - spaeker: Alicia Heimer
-    portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
     line: "\xBFEh\u2026? \xBFDe verdad? \xA1Vaya! \xA1Menos mal que te tengo! "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: Alicia...
     voiceClip: {fileID: 0}
   opciones:

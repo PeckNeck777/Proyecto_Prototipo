@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Mr. Moe Stache
-    portrait: {fileID: 21300000, guid: 751767ecee2ed2f4abc11f4b5945dcdc, type: 3}
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
     line: "Se\xF1orita Mizuki, es una dicha tenerla aqu\xED tan temprano. Espero
       que tenga listo el reporte que le ped\xED"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "(Si tan solo supiera que estoy a nada de renunciar para no tener que ver
       ese bigote tan desagradable\u2026) "
     voiceClip: {fileID: 0}
   - spaeker: Mr. Moe Stache
-    portrait: {fileID: 21300000, guid: 751767ecee2ed2f4abc11f4b5945dcdc, type: 3}
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
     line: "\xBFSe\xF1orita Mizuki? \xBFEstas escuchando?"
     voiceClip: {fileID: 0}
   opciones:

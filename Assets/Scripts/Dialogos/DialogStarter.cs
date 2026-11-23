@@ -22,6 +22,12 @@ public class DialogStarter : MonoBehaviour
     bool canIntercat = false;
     [SerializeField]
     bool interacted = false;
+    [SerializeField]
+    int voluntad = 0;
+    [SerializeField]
+    int mascara = 0;
+    [SerializeField]
+    int energia = 0;
 
     InputAction interact;
 
@@ -47,6 +53,9 @@ public class DialogStarter : MonoBehaviour
                     {
                         DialogManager.instance.BootDialogManager(dialog);
                         interacted = true;
+                        Stats.ModificarEM(energia);
+                        Stats.ModificarMS(mascara);
+                        Stats.ModificarVV(voluntad);
                     }
                     canIntercat = false;
 
