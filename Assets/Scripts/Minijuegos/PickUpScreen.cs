@@ -9,9 +9,11 @@ public class PickUpScreen : MonoBehaviour
     [SerializeField] PickupGame game;
     [SerializeField] GameObject panel;
     [SerializeField] GameObject cam;
+    [SerializeField] private PlayerController playerController;
 
     public void BotonEntregar()
     {
+        playerController.enabled = true;
         game.EntregarInformes();
         panel.SetActive(false);
         cam.SetActive(false);
@@ -19,7 +21,7 @@ public class PickUpScreen : MonoBehaviour
 
     public void BotonDesentregar()
     {
-
+        playerController.enabled = true;
         panel.SetActive(false);
         cam.SetActive(false);
     }

@@ -23,11 +23,12 @@ public class PhoneUI : MonoBehaviour
     [SerializeField] private Image voluntadImage;
     [SerializeField] private TMP_Text diaHora;
     [SerializeField] private bool telefonoAbrido = false;
+    [SerializeField] private DiarioManager diarioManager;
 
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.C))
+        if (Input.GetKeyDown(KeyCode.Tab))
         {
             ToggleTelefono();
             ActualizarRellenoActual();
@@ -73,6 +74,10 @@ public class PhoneUI : MonoBehaviour
         //diaHora.text = "Día: " + ObtenerDia(Stats.DiaActual) + " | " + ObtenerHora(Stats.HoraActual);
     }
    
+    public void ToggleDario()
+    {
+        diarioManager.ToogleDiario();
+    }
 
     public void MostrarEnergia()
     {

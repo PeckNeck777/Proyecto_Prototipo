@@ -15,12 +15,18 @@ public class AmongUsAsteroids : Minigame
     [SerializeField] private Transform[] puntosSpawn;
     [SerializeField] private GameObject reportePrefab;
     [SerializeField] private TMP_Text textoMini;
+    [SerializeField] private TMP_Text textoTarea;
+    [SerializeField] private GameObject panelinstru;
+    [SerializeField] private PlayerController playerController;
 
     private int reportes;
 
     public override void StartGame()
     {
         base.StartGame();
+        playerController.enabled = false;
+        duracion = 1000;
+        panelinstru.SetActive(false);
 
         type = MinigameType.Tiempo;
 
@@ -63,6 +69,9 @@ public class AmongUsAsteroids : Minigame
         
         if(reportes >= reportesADestruir)
         {
+            playerController.enabled = true;
+            panelinstru.SetActive(true);
+            textoTarea.text = "";
             JuegoCompletadoTrabajo(true);
         }
         

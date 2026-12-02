@@ -16,25 +16,36 @@ public class OldManConsMini : Minigame
     [SerializeField] private GameObject areaChidoLira;
     [SerializeField] private GameObject[] spawners;
     [SerializeField] private TMP_Text textoMini;
+    [SerializeField] private TMP_Text textoTarea;
+    [SerializeField] private GameObject panelinstru;
+    [SerializeField] private PlayerController playerController;
+    [SerializeField] private TMP_Text actualizarInfo;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public override void StartGame()
     {
         base.StartGame();
-
+        playerController.enabled = false;
+        duracion = 1000;
+        panelinstru.SetActive(false);
         cososCapturados = 0;
-
-        textoMini.text = "Presiona C cuando el cuadro este dentro del area, un total de 5 veces basta!";
+        actualizarInfo.text = "Precision exitosa : " + cososCapturados + "/" + cososPorCapturar; 
+        textoMini.text = "Presiona Z cuando el cuadro este dentro del area, un total de 5 veces basta!";
     }
 
 
     public void CosoitosCapturados()
     {
         cososCapturados++;
+        actualizarInfo.text = "Precision exitosa : " + cososCapturados + "/" + cososPorCapturar;
         //Destroy(areaChidoLira);
 
-        if(cososCapturados >= cososPorCapturar)
+        if (cososCapturados >= cososPorCapturar)
         {
+            playerController.enabled = true;
+            panelinstru.SetActive(true);
+            textoTarea.text = "";
+            actualizarInfo.text = "";
             JuegoCompletadoTrabajo(true);
         }
         else

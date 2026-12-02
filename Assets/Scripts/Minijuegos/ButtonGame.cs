@@ -13,6 +13,9 @@ public class ButtonGame : Minigame
     [Header("Informacion")]
     [SerializeField] private int numID;
     [SerializeField] private int totalID;
+    [SerializeField] private TMP_Text textoTarea;
+    [SerializeField] private GameObject panelinstru;
+    [SerializeField] private PlayerController playerController;
 
     [SerializeField] private GameObject[] todosLosBotones;
     [SerializeField] private TMP_Text textoMini;
@@ -20,6 +23,9 @@ public class ButtonGame : Minigame
     public override void StartGame()
     {
         base.StartGame();
+        playerController.enabled = false;
+        duracion = 1000;
+        panelinstru.SetActive(false);
 
         type = MinigameType.Tiempo;
         numID = 1;
@@ -44,6 +50,9 @@ public class ButtonGame : Minigame
 
         if(numID >= totalID)
         {
+            playerController.enabled = true;
+            panelinstru.SetActive(true);
+            textoTarea.text = "";
             JuegoCompletadoTrabajo(true);
             foreach (GameObject btn in todosLosBotones)
             {
