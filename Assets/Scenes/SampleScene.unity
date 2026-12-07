@@ -1054,8 +1054,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Gracias por jugar, esto ha sido todo por este prototipo, para salir del
-    juego haz click en el boton, cualquier comentario es bienvenido!
+  m_text: 'EEEEPA!
+
+    Que aun queda el dialogo final pero aun no esta listo...
+    cualquier feedback es necesario!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ca5e02739d769684c94d320768a648b0, type: 2}
   m_sharedMaterial: {fileID: -675748626585051864, guid: ca5e02739d769684c94d320768a648b0, type: 2}

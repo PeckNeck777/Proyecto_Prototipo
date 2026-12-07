@@ -18,7 +18,7 @@ public class SaveSystemo : MonoBehaviour
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
-            LoadStats();
+            //LoadStats();
         }
         else
         {

@@ -81,6 +81,36 @@ EditorBuildSettings:
     path: Assets/Scenes/Niveles/Escenas Casa/Casa_Noche_Jueves.unity
     guid: dd9f06e6056d27c47bf9e95f5f08b767
   - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Casa/Casa_Ma\xF1ana_Viernes.unity"
+    guid: fa8d638fffbf70649b18f51691d9119d
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Trabajo/Trabajo_Ma\xF1ana_Viernes.unity"
+    guid: b682ed90e8383754b9de0852aed3bf53
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Uni/Universidad_Ma\xF1ana_Viernes.unity"
+    guid: 2daea754400f02548a2c486b45496b1a
+  - enabled: 1
+    path: Assets/Scenes/Escenas/Minijuegos/Typing_Viernes.unity
+    guid: da53fc18f8d7a474e92be63d8dab81bf
+  - enabled: 1
+    path: Assets/Scenes/Escenas/Minijuegos/RightAfterABeer_Viernes.unity
+    guid: 8efb5be66c8205042816c93fbd5fb6ee
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Escenas Casa/Casa_Noche_Viernes.unity
+    guid: 30d3b1170e1630549a440abd4e76b596
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Casa/Casa_Ma\xF1ana_Sabado_Cita.unity"
+    guid: 138ec18f8f8267449a71e074c1600798
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Casa/Casa_Ma\xF1ana_Sabado_Normal.unity"
+    guid: 97a2c2997b49f0f4895b0007dbcbdaff
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Casa/Casa_Ma\xF1ana_Domingo_Cita.unity"
+    guid: 8761e7a8c86a5144f88d84b25959279b
+  - enabled: 1
+    path: "Assets/Scenes/Niveles/Escenas Casa/Casa_Ma\xF1ana_Domingo_Normal.unity"
+    guid: 4fffd44cc7fdd724f90962ea731ad018
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 0

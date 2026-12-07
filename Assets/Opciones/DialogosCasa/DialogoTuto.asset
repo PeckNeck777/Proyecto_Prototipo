@@ -27,22 +27,48 @@ MonoBehaviour:
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
-    line: C para abrir mi telegono y ver mis estados...
+    line: TAB para abrir mi telefono
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
-    line: Mi psicologo lo recomendo mucho...
+    line: Ahi abran varios botones...
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
-    line: J para abrir mi diario y ver mis pensamientos...
+    line: Pero puedo ver mi energia mental, mascara social y voluntad de vivir
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
-    line: Aunque se actualiza cada noche!
+    line: Y tambien abrir mi diario con el boton grande!
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
-    line: Creo que es todo!
+    line: Con TAB lo cierro
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: Y en mi diario estaran los personajes... y se actualizara cada noche con
+      los pensamientos de que tal me fue el dia
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: WASD para moverse...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: Y presionar E para interactuar con personas y cosas...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: Valdria la pena acercarse a ciertos objetos para saber si tienen dialogo...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: Y seria todo! Mi psicologo me recomendo hacerlo... y por si quiero recodar...
+      en mi diario estara un recordatorio de los controles!
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: Eso seria todo!
     voiceClip: {fileID: 0}
   opciones: []

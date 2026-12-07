@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: ActividadPeli
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Bueno\u2026 es s\xE1bado\u2026 ahora\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "\xBFQu\xE9 puedo hacer?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Supongo que la dejar\xE9 prendida por ruido\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Puedo jugar Pokemon\u2026 y cazar a un shiny\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Un chance de 4096\u2026 pero bueno\u2026  "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Es s\xE1bado y puedo hacerlo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Igual\u2026 no es como si alguien me estuviera esperando "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "(4 horas despu\xE9s) "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Ah\u2026 bueno, no pude conseguir nada\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Y ahora estoy consciente de todo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: 'Y me siento culpable por haber desperdiciado tanto tiempo.  '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: Odio todo.
+    voiceClip: {fileID: 0}
+  opciones:
+  - {fileID: 11400000, guid: 92fd4e4e67881024082b190bcfb1cb09, type: 2}

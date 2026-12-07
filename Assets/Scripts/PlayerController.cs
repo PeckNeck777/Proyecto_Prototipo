@@ -13,7 +13,8 @@ public class PlayerController : MonoBehaviour
     InputAction interactuar;
 
     CharacterController controller;
-
+    Animator animator;
+    string ultimaDireccion = "Idle";
     Vector3 velocity;
     bool grounded;
     float originalSpeed;
@@ -32,12 +33,7 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         controller = GetComponent<CharacterController>();
-        //if (Stats.PosJugador != Vector3.zero)
-        //{
-        //    controller.enabled = false;
-        //    transform.position = Stats.PosJugador;
-        //    controller.enabled = true;
-        //}
+        animator = GetComponentInChildren<Animator>();
     }
     void Start()
     {
@@ -74,13 +70,29 @@ public class PlayerController : MonoBehaviour
         Vector3 dir = forward * input.y + right * input.x;
         controller.Move(dir * speed * Time.deltaTime);
 
-        if (shouldMovedirection && dir.sqrMagnitude > 0.001f)
+        string nuevaDireccion = "Idle";
+
+        if (input.sqrMagnitude > 0.01f)
         {
-            Quaternion toRotation = Quaternion.LookRotation(dir, Vector3.up);
-            transform.rotation = Quaternion.Slerp(transform.rotation, toRotation, 10 * Time.deltaTime);
+            if (Mathf.Abs(input.x) > Mathf.Abs(input.y))
+            {
+                nuevaDireccion = input.x > 0 ? "Derecha" : "Izquierda";
+            }
+            else if (Mathf.Abs(input.y) > Mathf.Abs(input.x))
+            {
+                nuevaDireccion = input.y > 0 ? "Atras" : "Frente";
+            }
+            else
+            {
+                nuevaDireccion = ultimaDireccion;
+            }
         }
 
-        //Stats.PosJugador = transform.position;
+        if (nuevaDireccion != ultimaDireccion)
+        {
+            animator.SetTrigger(nuevaDireccion);
+            ultimaDireccion = nuevaDireccion;
+        }
 
         if (run.IsPressed())
         {
@@ -91,6 +103,8 @@ public class PlayerController : MonoBehaviour
         {
             Debug.Log("Has interactuado!");
         }
+       
+      
     }
 
 }

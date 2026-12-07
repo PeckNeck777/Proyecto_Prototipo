@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca9f0a3ec70487a4bb404a4fd2e12dcd, type: 3}
   m_Name: Alicia_OpcionCita 1
   m_EditorClassIdentifier: Assembly-CSharp::OptionDialog
-  optionText: "\xBFT-Te acordaste? (Carajo\u2026 cada d\xEDa me enamora m\xE1s)"
+  optionText: "\xBFT-Te acordaste? (Carajo\u2026 cada d\xEDa me enamora m\xE1s) (Mantener
+    la cita)"
   afectaAAlicia: 1
   nuevoEstado: 1
   dialog: {fileID: 11400000, guid: e07070741fb91dd43ba4e77b2a431df0, type: 2}

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Alicia_OpcionCita 2
   m_EditorClassIdentifier: Assembly-CSharp::OptionDialog
   optionText: "\xBFDe verdad anotaste todo para el s\xE1bado? Me sorprende que no
-    hayas perdido la cabeza antes\u2026"
+    hayas perdido la cabeza antes\u2026 (Mantener la cita)"
   afectaAAlicia: 1
   nuevoEstado: 1
   dialog: {fileID: 11400000, guid: 4a3a318d564c3aa40b2ff1807c16e9a5, type: 2}

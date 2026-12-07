@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca9f0a3ec70487a4bb404a4fd2e12dcd, type: 3}
   m_Name: Alicia_OpcionCita 2
   m_EditorClassIdentifier: Assembly-CSharp::OptionDialog
-  optionText: Espero y no tenga que recordarte...
+  optionText: Espero y no tenga que recordarte... (Mantener la cita)
   afectaAAlicia: 1
   nuevoEstado: 1
   dialog: {fileID: 11400000, guid: 149f815ff5cefbe4f9490caed6187443, type: 2}

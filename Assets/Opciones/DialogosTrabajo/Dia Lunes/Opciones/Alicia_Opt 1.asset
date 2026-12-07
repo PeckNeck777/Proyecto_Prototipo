@@ -12,9 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca9f0a3ec70487a4bb404a4fd2e12dcd, type: 3}
   m_Name: Alicia_Opt 1
   m_EditorClassIdentifier: Assembly-CSharp::OptionDialog
-  optionText: "Empat\xEDa para la mejor mujer que he conocido"
+  optionText: "Empat\xEDa para la mejor mujer que he conocido (No invitar)"
   afectaAAlicia: 1
   nuevoEstado: 2
-  claveDiario: 
-  rutaEspe: 1
   dialog: {fileID: 11400000, guid: a89e502d289834c48a5087a7ff96ddc6, type: 2}

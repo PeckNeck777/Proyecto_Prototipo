@@ -6,9 +6,12 @@ using UnityEngine.InputSystem;
 public class AutomaticDialogStarter : MonoBehaviour
 {
     [SerializeField]
-    Dialog dialog;
+    Dialog dialogoBadEnding;
     [SerializeField]
-    Dialog dialogSecond;
+    Dialog dialogoGoodEnding;
+    [SerializeField]
+    Dialog dialogAliciaEnding;
+
     [SerializeField]
     Sprite portrait;
     [SerializeField]
@@ -17,6 +20,12 @@ public class AutomaticDialogStarter : MonoBehaviour
     bool canIntercat = false;
     [SerializeField]
     bool interacted = false;
+
+    int voluntad;
+    int mascara;
+    int energia;
+    int promedio;
+    EstadosAlicia estado;
 
 
     InputAction interact;
@@ -29,21 +38,42 @@ public class AutomaticDialogStarter : MonoBehaviour
 
     private void Update()
     {
+        voluntad = Stats.VV;
+        mascara = Stats.MS;
+        energia = Stats.EM;
+
+        promedio = (voluntad + mascara + energia) / 3;
+
         if (canIntercat)
         {
             if (!DialogManager.instance.CurrentlyInDialog)
             {
-                    if (interacted && dialogSecond != null)
+                Dialog dialogoAEjectuar = DialogoEjecutado();
+
+                if (!interacted)
                     {
-                        DialogManager.instance.BootDialogManager(dialogSecond);
+                        DialogManager.instance.BootDialogManager(dialogoAEjectuar);
                     }
-                    else
-                    {
-                        DialogManager.instance.BootDialogManager(dialog);
-                    }
+                 
                     canIntercat = false;
 
             }
+        }
+    }
+
+    public Dialog DialogoEjecutado()
+    {
+        if(Stats.EstadoAlicia == EstadosAlicia.Invitada)
+        {
+            return dialogAliciaEnding;
+        }
+        else if(promedio <= 50)
+        {
+            return dialogoBadEnding;
+        }
+        else
+        {
+            return dialogoGoodEnding;
         }
     }
     private void OnTriggerEnter(Collider other)
@@ -57,11 +87,6 @@ public class AutomaticDialogStarter : MonoBehaviour
             canIntercat = true;
 
         }
-    }
-
-    private void OnTriggerStay(Collider other)
-    {
-
     }
 
     private void OnTriggerExit(Collider other)

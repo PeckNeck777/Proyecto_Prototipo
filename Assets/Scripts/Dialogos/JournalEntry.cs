@@ -29,11 +29,15 @@ public class JournalEntry : MonoBehaviour
     [Header("Entradas informacion")]
     public EstadosAlicia nuevoEstado;
     public int voluntadVivir;
+    public int mascaraSocial;
+    public int energiaMental;
     public EstadoDia estadoDia;
     public int diaActu;
     public DatosDiario[] datos;
 
     int vvGuardada;
+    int msGuardada;
+    int emGuardada;
     EstadosAlicia aliciaGuardada;
 
    
@@ -51,6 +55,8 @@ public class JournalEntry : MonoBehaviour
     {
         diaActu = PlayerPrefs.GetInt("CurrentDay", 0);
         voluntadVivir = Stats.VV;
+        mascaraSocial = Stats.MS;
+        energiaMental = Stats.EM;
         nuevoEstado = Stats.EstadoAlicia;
 
 
@@ -62,15 +68,19 @@ public class JournalEntry : MonoBehaviour
             if (dia <= diaActu)
             {
                 vvGuardada = PlayerPrefs.GetInt("Dia_" + dia + "_VV");
+                msGuardada = PlayerPrefs.GetInt("Dia_" + dia + "_MS");
+                emGuardada = PlayerPrefs.GetInt("Dia_" + dia + "_EM");
                 aliciaGuardada = (EstadosAlicia)PlayerPrefs.GetInt("Dia_" + dia + "_Alicia");
 
+                int promedio = (vvGuardada + msGuardada + emGuardada)/3;
 
-                if (vvGuardada <= 30)
+
+                if (promedio <= 30)
                 {
                     estadoDia = EstadoDia.DiaMalo;
 
                 }
-                else if (vvGuardada <= 60)
+                else if (promedio <= 60)
                 {
                     estadoDia = EstadoDia.DiaRegular;
                 }
@@ -140,6 +150,8 @@ public class JournalEntry : MonoBehaviour
         diaActu++;
 
         PlayerPrefs.SetInt("Dia_" + diaActu + "_VV", Stats.VV);
+        PlayerPrefs.SetInt("Dia_" + diaActu + "_MS", Stats.MS);
+        PlayerPrefs.SetInt("Dia_" + diaActu + "_EM", Stats.EM);
         PlayerPrefs.SetInt("Dia_" + diaActu + "_Alicia", (int)Stats.EstadoAlicia);
         PlayerPrefs.SetInt("CurrentDay", diaActu);
         PlayerPrefs.Save();

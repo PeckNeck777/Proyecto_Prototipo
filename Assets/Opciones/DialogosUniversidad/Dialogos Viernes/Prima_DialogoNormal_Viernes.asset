@@ -14,44 +14,44 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialog
   conversation:
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
     line: "Est\xE1s m\xE1s callada que de costumbre\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: fe3443eae0e0d0a4cb5083a50d256659, type: 3}
     line: "Mizu\u2026 solo quer\xEDa pedirte disculpas por como te he tratado\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Estoy acostumbrada\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: fe3443eae0e0d0a4cb5083a50d256659, type: 3}
     line: "Desde que \xE9ramos ni\xF1as\u2026 siempre has estado acostumbrada\u2026 "
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: b21822ee9b70b684ca7d7e05747af896, type: 3}
     line: "Solo\u2026 no cambies, \xBFS\xED? Eres la \xFAnica que me mantiene con
       los p\xEDes en la tierra\u2026"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Prima\u2026"
     voiceClip: {fileID: 0}
   - spaeker: Prima Donna
-    portrait: {fileID: 21300000, guid: 18886ddef4b8511469a8c5fb590c74ae, type: 3}
+    portrait: {fileID: 21300000, guid: 757d090a76043c04e80aa12247b90c19, type: 3}
     line: "\xA1No te emociones! \xA1Sigo siendo la estrella de este pasillo!"
     voiceClip: {fileID: 0}
   - spaeker: Mizuki
-    portrait: {fileID: 21300000, guid: 3e2ff052315324a40ad96395d365d6e4, type: 3}
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
     line: (Asiente)
     voiceClip: {fileID: 0}
   opciones: []

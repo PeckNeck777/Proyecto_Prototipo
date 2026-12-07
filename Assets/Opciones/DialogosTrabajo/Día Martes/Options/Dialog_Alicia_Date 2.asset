@@ -13,9 +13,7 @@ MonoBehaviour:
   m_Name: Dialog_Alicia_Date 2
   m_EditorClassIdentifier: Assembly-CSharp::OptionDialog
   optionText: "\xBFTe fijaste en mi ropa?\u2026 Me sorprende que notes eso con lo
-    despistada que andas siempre."
+    despistada que andas siempre. (Mantener la cita)"
   afectaAAlicia: 1
   nuevoEstado: 1
-  claveDiario: 
-  rutaEspe: 1
   dialog: {fileID: 11400000, guid: aaa5f5e4361adfa42b024b4c691fd6d1, type: 2}

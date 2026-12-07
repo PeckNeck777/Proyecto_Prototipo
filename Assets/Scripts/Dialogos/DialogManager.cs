@@ -33,6 +33,10 @@ public class DialogManager : MonoBehaviour
     [SerializeField] private GameObject optionPrefb;
 
     [SerializeField] private PlayerController playerController;
+    [SerializeField] private PhoneUI phone;
+
+    [SerializeField] FonfoAnim fondo;
+
 
     public bool CurrentlyInDialog { get { return currentInDialog; } set { currentInDialog = value; } }
 
@@ -93,6 +97,8 @@ public class DialogManager : MonoBehaviour
         {
             dialogCanvas.SetActive(false);
             playerController.enabled = true;
+            phone.enabled = true;
+            fondo.HacerFalse();
         }
     }
 
@@ -106,6 +112,8 @@ public class DialogManager : MonoBehaviour
         conversation = dialog.Conversation;
         dialogIndex = 0;
         playerController.enabled = false;
+        phone.enabled = false;
+        fondo.HacerTrue();
         ClearOptions();
 
         if (conversation != null && conversation.Length > 0)

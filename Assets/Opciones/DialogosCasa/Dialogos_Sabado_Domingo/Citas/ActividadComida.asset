@@ -1,0 +1,238 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: ActividadComida
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xBFSalimos a comer?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1Si! Eso es lo que hacen las personas en las citas\u2026 \xBFVerdad? "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Creo que s\xED! "
+    voiceClip: {fileID: 0}
+  - spaeker: Restaurante
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '(En el restaurante) '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Ah\u2026 es\u2026 mucha gente\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
+    line: "\xBFEst\xE1s bien?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Creo\u2026 que si\u2026 estar\xE9 bien\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
+    line: "Tus brazos\u2026 est\xE1n pegados a tu cuerpo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "AH! P-perd\xF3n\u2026 es un h\xE1bito nervioso\u2026 pero si no lo hago\u2026
+      se me hace m\xE1s dif\xEDcil procesar\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Todo esto\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "\xBFQuieres irte?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xA1NO! Digo\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "No\u2026 no quiero arruinar la cita\u2026 Se supone que comemos, nos re\xEDmos
+      y nos divertimos, \xBFno? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "\xA1Se supone que todo deber\xEDa ser bonito! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Siempre ha sido as\xED\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
+    line: "\xBFSeg\xFAn qui\xE9n? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Las pel\xEDculas\u2026 siempre que 2 personas salen y hacen esto\u2026
+      se gustan m\xE1s despu\xE9s y todo es flores y colores bonitos "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "Solo\u2026 necesito distraerme para no estar tan nerviosa\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Bueno\u2026 de ser as\xED\u2026 \xBFYa sabes que vas a pedir? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "C-Creo que s\xED\u2026 estaba viendo la carne\u2026 se ve muy \xBFCarnosa?
+      pero trae papas\u2026 y una gaseosa "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Luego estaban los tacos\u2026 pero traen pi\xF1a\u2026 aunque creo que
+      puedo pedirlos sin pi\xF1a\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Y luego estaba el S\xE1ndwich de queso\u2026 se ve\u2026 muy rico\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1Creo que es la mejor opci\xF3n! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Vaya\u2026 \xA1Son cosas simples! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Lo se\u2026 no me gustan mucho\u2026 los vegetales o las texturas raras\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "Ay\u2026 tengo un paladar de ni\xF1a de 5 a\xF1os "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Pero est\xE1 bien! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "\xBFLo est\xE1\u2026? "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Claro que s\xED! Adem\xE1s, ya sabes qu\xE9 quieres pedir. No tienes
+      que complicarte tanto.  "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Bueno\u2026 me gusta ser directa\u2026 honestamente no entiendo el mandar
+      indirectas o darle vueltas a todo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Y eso\u2026 me encanta de ti\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xBFAh?"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "Ponte a pensar Mizu\u2026 cuando me invitaste\u2026 lo hiciste sin rodeos\u2026
+      quiz\xE1s no digas cosas por miedo pero cuando  lo haces\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Eres 100% honesta! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Gracias\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "Y tambi\xE9n bajaste los brazos\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Es cierto\u2026 supongo que pensar en ti\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Es algo bueno despu\xE9s de todo "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "\xBFAh s\xED? \xBFY eso por qu\xE9?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Porque\u2026 cuando pienso en ti, dejo de preocuparme tanto por las dem\xE1s
+      cosas. "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xBFQu\xE9?"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Nada\u2026 es que a veces dices cosas muy bonitas sin darte cuenta. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xA1P-pero lo digo en serio! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1JAJAJA! \xA1Ya lo s\xE9! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xA1No te r\xEDas!"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "No me estoy riendo de ti, cari\xF1o. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Bueno\u2026 puedes seguir sonriendo entonces. "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Si es as\xED\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Espero que pienses en m\xED todo el tiempo de ahora en adelante\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "\xA1Prometido!"
+    voiceClip: {fileID: 0}
+  opciones:
+  - {fileID: 11400000, guid: edd8d07ab23cec54d8931f5109b1d1be, type: 2}

@@ -19,6 +19,12 @@ public class DialogStarterAlicia : MonoBehaviour
     bool canIntercat = false;
     [SerializeField]
     bool interacted = false;
+    [SerializeField]
+    AudioSource source;
+    [SerializeField]
+    AudioClip clip;
+    [SerializeField]
+    bool afectaStats;
 
     [SerializeField]
     int voluntadDate = 0;
@@ -73,6 +79,12 @@ public class DialogStarterAlicia : MonoBehaviour
                             Stats.ModificarMS(mascaraNoDate);
                             Stats.ModificarVV(voluntadNoDate);
                         }
+
+                        if (afectaStats && clip != null)
+                        {
+                            source.PlayOneShot(clip);
+                        }
+                        afectaStats = false;
 
                     }
 

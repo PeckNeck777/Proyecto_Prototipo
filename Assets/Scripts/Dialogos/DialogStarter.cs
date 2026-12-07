@@ -7,7 +7,7 @@ using UnityEngine.InputSystem;
  *   correspondiente al gestor principal.
  */
 
-[RequireComponent (typeof(Collider))]
+[RequireComponent(typeof(Collider))]
 public class DialogStarter : MonoBehaviour
 {
     [SerializeField]
@@ -23,11 +23,18 @@ public class DialogStarter : MonoBehaviour
     [SerializeField]
     bool interacted = false;
     [SerializeField]
+    bool afectaStats;
+    [SerializeField]
+    AudioSource source;
+    [SerializeField]
+    AudioClip clip;
+    [SerializeField]
     int voluntad = 0;
     [SerializeField]
     int mascara = 0;
     [SerializeField]
     int energia = 0;
+
 
     InputAction interact;
 
@@ -56,6 +63,12 @@ public class DialogStarter : MonoBehaviour
                         Stats.ModificarEM(energia);
                         Stats.ModificarMS(mascara);
                         Stats.ModificarVV(voluntad);
+
+                        if(afectaStats &&  clip != null )
+                        {
+                            source.PlayOneShot(clip);
+                        }
+                        afectaStats = false;
                     }
                     canIntercat = false;
 
@@ -63,6 +76,7 @@ public class DialogStarter : MonoBehaviour
 
             }
         }
+
     }
     private void OnTriggerEnter(Collider other)
     {

@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: ActividadPelicula
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "\xBFTienes tele? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: " B-bueno\u2026 a veces sirve o a veces no\u2026  "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "\xBFTe apetece tratar de ver una peli? "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "\xBFContigo? Siempre\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Tele
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Se prende la tele*'
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "*Sent\xE1ndose a su lado* \xA1Funciono! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Sabes\u2026 esta pel\xEDcula siempre me ha encantado\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "\xBFDe verdad? Yo nunca le pude seguir el hilo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "S-si\u2026 a decir verdad\u2026 siempre me gustan\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Esas pel\xEDculas donde los protagonistas\u2026 tienen miedo de ser como
+      son o sentirse solos\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Y luego encuentran algo o alguien que les ayuda a sentirse\u2026 pertenecidos
+      en este mundo\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: " \xA1Como la de Kpop Demon Hunters! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Las canciones son buenas\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xBF\xA1VERDAD?!"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1No me hagas empezar con Golden\u2026! La canci\xF3n habla de un sue\xF1o
+      inalcanzable y de esconderse por miedo\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1Pero luego est\xE1 esa energ\xEDa! \xA1El momento en que dicen que
+      est\xE1n cansadas de esconderse! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1No s\xE9 qu\xE9 tiene esa parte, pero\u2026! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1Me da un escalofr\xEDo en la espalda! Las voces y el ritmo son tan
+      perfectos que\u2026 que\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "Ah\u2026 \xA1L-lo siento! No dejo de hablar\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "*Se acerca* \xBFY lo malo de eso? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xBFQ-que? "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "*Le toma la mano* Me gusta escucharte\u2026 Mizu "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "No te tienes que disculpar\u2026 por expresarte\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "L-lo se\u2026 y lo siento\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "\xA1Sin disculpas!"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Conmigo no tienes que disculparte por ser t\xFA misma, \xBFs\xED?"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Se que ser\xE1 dif\xEDcil\u2026 pero nos debemos apoyar, \xBFno?"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "L-lo intentar\xE9\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xBFVes que no fue tan dif\xEDcil, lindura? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xBF\xA1Lindura?! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Ay\u2026 \xA1Qu\xE9 tierna cuando te pones roja! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xA1Mejor terminemos de ver la pel\xEDcula! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Un placer\u2026"
+    voiceClip: {fileID: 0}
+  opciones:
+  - {fileID: 11400000, guid: dc6a73953d77f9f4c91cf76594e70fc4, type: 2}
