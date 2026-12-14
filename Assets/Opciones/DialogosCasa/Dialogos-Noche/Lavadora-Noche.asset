@@ -20,7 +20,7 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: El tambor gira en la oscuridad...
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 9630356135802204b81b9b21c0591343, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Dando vueltas y vueltas sobre el mismo eje, sin llegar a ning\xFAn lado,
@@ -29,5 +29,5 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Qu\xE9 met\xE1fora tan est\xFApida y perfecta de mi puta rutina."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 8b7246966302f304395ad3af9b29015a, type: 3}
   opciones: []

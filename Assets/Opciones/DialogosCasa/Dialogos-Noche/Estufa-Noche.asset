@@ -20,7 +20,7 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: Giro las perillas sin encender el fuego...
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 9ba571fcf7c960c43ae84ca76da44dc1, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: El olor a gas empieza a salir suavemente.
@@ -29,7 +29,7 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Un f\xF3sforo. Solo bastar\xEDa una sola chispa y ni el trabajo, ni la
       universidad, ni yo ser\xEDamos un problema ma\xF1ana."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: ef6d109ac88e727478aab5aa82de418a, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: ...
@@ -37,5 +37,5 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Cierro la perilla. Todav\xEDa no, Mizuki. Todav\xEDa no."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 1d1f59ed3c9b21c4e83870a4b9e04af7, type: 3}
   opciones: []

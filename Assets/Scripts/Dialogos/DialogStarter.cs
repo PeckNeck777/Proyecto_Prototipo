@@ -11,7 +11,11 @@ using UnityEngine.InputSystem;
 public class DialogStarter : MonoBehaviour
 {
     [SerializeField]
-    Dialog dialog;
+    Dialog dialogEstable;
+    [SerializeField]
+    Dialog dialogComplicado;
+    [SerializeField]
+    Dialog dialogCritico;
     [SerializeField]
     Dialog dialogSecond;
     [SerializeField]
@@ -29,11 +33,29 @@ public class DialogStarter : MonoBehaviour
     [SerializeField]
     AudioClip clip;
     [SerializeField]
-    int voluntad = 0;
+    DiarioManager diarioManager;
     [SerializeField]
-    int mascara = 0;
-    [SerializeField]
-    int energia = 0;
+    PhoneUI phoneUI;
+
+    [Header("Cambios - Estado estable")]
+    [SerializeField] int energiaEstable;
+    [SerializeField] int mascaraEstable;
+    [SerializeField] int voluntadEstable;
+
+    [Header("Cambios - Estado complicado")]
+    [SerializeField] int energiaComplicada;
+    [SerializeField] int mascaraComplicada;
+    [SerializeField] int voluntadComplicada;
+
+    [Header("Cambios - Estado crítico")]
+    [SerializeField] int energiaCritica;
+    [SerializeField] int mascaraCritica;
+    [SerializeField] int voluntadCritica;
+
+    int voluntad;
+    int mascara;
+    int energia;
+    int promedio;
 
 
     InputAction interact;
@@ -41,28 +63,38 @@ public class DialogStarter : MonoBehaviour
     private void Start()
     {
         interact = InputSystem.actions.FindAction("Interact");
+        phoneUI = FindFirstObjectByType<PhoneUI>();
+        diarioManager = FindFirstObjectByType<DiarioManager>();
     }
 
 
     private void Update()
     {
-        if(canIntercat)
+        voluntad = Stats.VV;
+        mascara = Stats.MS;
+        energia = Stats.EM;
+
+        promedio = (voluntad + mascara + energia) / 3;
+
+        if (canIntercat)
         {
             if (!DialogManager.instance.CurrentlyInDialog)
             {
                 if (interact.WasPressedThisFrame())
                 {
-                    if(interacted && dialogSecond != null)
+                    phoneUI.CerrarTelefono();
+                    diarioManager.CerrarDiario();
+                    Dialog dialogoAEjectuar = DialogoEjecutado();
+
+                    if (interacted && dialogSecond != null)
                     {
                         DialogManager.instance.BootDialogManager(dialogSecond);
                     }
                     else
                     {
-                        DialogManager.instance.BootDialogManager(dialog);
+                        DialogManager.instance.BootDialogManager(dialogoAEjectuar);
                         interacted = true;
-                        Stats.ModificarEM(energia);
-                        Stats.ModificarMS(mascara);
-                        Stats.ModificarVV(voluntad);
+                        CambioStats();
 
                         if(afectaStats &&  clip != null )
                         {
@@ -78,6 +110,44 @@ public class DialogStarter : MonoBehaviour
         }
 
     }
+
+    public Dialog DialogoEjecutado()
+    {
+        if(promedio >= 60)
+        {
+            return dialogEstable;
+        }
+        else if(promedio >= 30)
+        {
+            return dialogComplicado;
+        }
+        else
+        {
+            return dialogCritico;
+        }
+    }
+
+    public void CambioStats()
+    {
+        if (promedio >= 60)
+        {
+            Stats.ModificarEM(energiaEstable);
+            Stats.ModificarMS(mascaraEstable);
+            Stats.ModificarVV(voluntadEstable);
+        }
+        else if (promedio >= 30)
+        {
+            Stats.ModificarEM(energiaComplicada);
+            Stats.ModificarMS(mascaraComplicada);
+            Stats.ModificarVV(voluntadComplicada);
+        }
+        else
+        {
+            Stats.ModificarEM(energiaCritica);
+            Stats.ModificarMS(mascaraCritica);
+            Stats.ModificarVV(voluntadCritica);
+        }
+    }
     private void OnTriggerEnter(Collider other)
     {
         if(!DialogManager.instance.CurrentlyInDialog)
@@ -86,6 +156,8 @@ public class DialogStarter : MonoBehaviour
             DialogManager.instance.SetText("Press E to interact");
             DialogManager.instance.SetSpeaker(speakr);
             DialogManager.instance.SetPortrait(portrait);
+            phoneUI.CerrarTelefono();
+            diarioManager.CerrarDiario();
             canIntercat = true;
 
         }

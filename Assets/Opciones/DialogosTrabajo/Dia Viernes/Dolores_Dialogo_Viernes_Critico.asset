@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Dolores_Dialogo_Viernes_Critico
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Vaya! \xA1Hasta que termine la semana! Espero que el lunes vengas
+      con mejor cara. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Lo intentar\xE9\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Y deja de andar tan apagada! \xA1Pareces un fantasma! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Quiz\xE1s deber\xEDa probarlo\u2026 al menos as\xED no tendr\xEDa que
+      venir a trabajar. "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1No s\xE9 qu\xE9 hacer contigo!"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Cr\xE9ame\u2026 yo tampoco"
+    voiceClip: {fileID: 0}
+  opciones: []

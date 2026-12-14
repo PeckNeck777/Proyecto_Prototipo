@@ -13,6 +13,13 @@ public class AutomaticDialogStarter : MonoBehaviour
     Dialog dialogAliciaEnding;
 
     [SerializeField]
+    GameObject panelBadEnding;
+    [SerializeField]
+    GameObject panelGoodEnding;
+    [SerializeField]
+    GameObject panelTrueEnding;
+
+    [SerializeField]
     Sprite portrait;
     [SerializeField]
     string speakr;
@@ -49,15 +56,33 @@ public class AutomaticDialogStarter : MonoBehaviour
             if (!DialogManager.instance.CurrentlyInDialog)
             {
                 Dialog dialogoAEjectuar = DialogoEjecutado();
+                GameObject panelTrue = PanelFinal();
 
                 if (!interacted)
                     {
                         DialogManager.instance.BootDialogManager(dialogoAEjectuar);
+                        panelTrue.SetActive(true);
                     }
                  
                     canIntercat = false;
 
             }
+        }
+    }
+
+    public GameObject PanelFinal()
+    {
+        if (Stats.EstadoAlicia == EstadosAlicia.Invitada)
+        {
+            return panelTrueEnding;
+        }
+        else if (promedio <= 50)
+        {
+            return panelBadEnding;
+        }
+        else
+        {
+            return panelGoodEnding;
         }
     }
 

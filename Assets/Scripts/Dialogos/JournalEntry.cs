@@ -136,7 +136,7 @@ public class JournalEntry : MonoBehaviour
             else
             {
                 datos[i].textoDiario.text = "?????\nDia aun no occure, espera un poco mas";
-                datos[i].textoAlicia.text  = "???";
+                datos[i].textoAlicia.text  = "???\n Aun no se habla con Alicia";
             }
         }
 

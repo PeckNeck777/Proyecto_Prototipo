@@ -20,7 +20,7 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "El ruido blanco de la televisi\xF3n..."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 1d1f59ed3c9b21c4e83870a4b9e04af7, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "En la ma\xF1ana le ten\xEDa miedo al silencio."
@@ -29,5 +29,5 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Ahora el silencio dentro de mi cabeza es tan estruendoso que desear\xEDa
       que la tele me ensordeciera de verdad."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 5ebd2442fa625bc459619a0da94a4ee6, type: 3}
   opciones: []

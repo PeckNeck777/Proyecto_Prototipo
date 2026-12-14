@@ -30,5 +30,5 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Pero ma\xF1ana tendr\xE9 que volver a cruzarla y ponerme la misma puta
       sonrisa de mentira para que nadie pregunte nada."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 1d1f59ed3c9b21c4e83870a4b9e04af7, type: 3}
   opciones: []

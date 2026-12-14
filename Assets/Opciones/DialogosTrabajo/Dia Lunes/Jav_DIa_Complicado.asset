@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Jav_DIa_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Jav A.B. Ean
+    portrait: {fileID: 21300000, guid: a0d8dd10698174e428bf6b0b21f7dca9, type: 3}
+    line: "Carajo\u2026 te ves mal\u2026 m\xE1s que antes \xBFTodo en orden? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "S\xED\u2026 todo bien, ya sabes, un poco de todo. Nunca se puede tener
+      una vida tranquila."
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Pens\xE9 que alguien con 3 hijos lo sabr\xEDa. "
+    voiceClip: {fileID: 0}
+  - spaeker: Jav A.B. Ean
+    portrait: {fileID: 21300000, guid: a0d8dd10698174e428bf6b0b21f7dca9, type: 3}
+    line: "Meh\u2026 una vez es as\xED durante tantos a\xF1os dejas de notar la diferencia. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: 'Ojala hacerlo pronto '
+    voiceClip: {fileID: 0}
+  opciones: []

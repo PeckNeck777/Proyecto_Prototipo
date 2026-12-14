@@ -64,14 +64,13 @@ public class PhoneUI : MonoBehaviour
 
         if(telefonoAbrido)
         {
-            ActualizarPantalla();
             MostrarEnergia();
         }
     }
 
-    public void ActualizarPantalla()
+    public void CerrarTelefono()
     {
-        //diaHora.text = "Día: " + ObtenerDia(Stats.DiaActual) + " | " + ObtenerHora(Stats.HoraActual);
+        phonePanel.SetActive(false);
     }
    
     public void ToggleDario()

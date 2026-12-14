@@ -20,11 +20,11 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: Pantalla en negro. Veo mi propio reflejo en el cristal.
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 1d1f59ed3c9b21c4e83870a4b9e04af7, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Qu\xE9 asco de cara. Qu\xE9 asco de postura. Qu\xE9 asco de existencia."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: fbeea59e553b2724c99f3368a5faabfc, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Buscaba mierdas raras en la ma\xF1ana para distraerme de lo pat\xE9tica
@@ -34,5 +34,5 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Ahora ni la pantalla encendida me quita la sensaci\xF3n de que soy un
       desperdicio de espacio."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 5ebd2442fa625bc459619a0da94a4ee6, type: 3}
   opciones: []

@@ -35,6 +35,11 @@ public class SaveSystemo : MonoBehaviour
         SaveStats();
     }
 
+    public void SalirJuego()
+    {
+        Application.Quit();
+    }
+
     public void OnApplicationPause(bool pause)
     {
         if (pause) SaveStats();
@@ -94,9 +99,9 @@ public class SaveSystemo : MonoBehaviour
     //Se llama con el boton de nuevo juego
     public void DeleteData()
     {
-        Stats.MS = 100;
-        Stats.EM = 100;
-        Stats.VV = 100;
+        Stats.MS = 70;
+        Stats.EM = 70;
+        Stats.VV = 70;
 
         PlayerPrefs.SetInt("CurrentDay", 0);
 

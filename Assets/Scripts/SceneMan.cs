@@ -35,4 +35,9 @@ public class SceneMan : MonoBehaviour
     {
         SceneManager.LoadScene(sceneNum);
     }
+
+    public void OpenLink(string link)
+    {
+        Application.OpenURL(link);
+    }
 }

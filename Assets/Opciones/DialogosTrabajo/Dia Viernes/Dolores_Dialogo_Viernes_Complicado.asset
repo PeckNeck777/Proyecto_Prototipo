@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Dolores_Dialogo_Viernes_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Finalmente viernes! \xBFTienes planes para el fin de semana? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Sobrevivir, dormir y fingir que no trabajo aqu\xED. "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Qu\xE9 desperdicio de juventud! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Cr\xE9ame\u2026 usted tampoco parece estar aprovechando demasiado la suya. "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1\xBFQU\xC9?! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xA1Feliz viernes, vieja bruja! "
+    voiceClip: {fileID: 0}
+  opciones: []

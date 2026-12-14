@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Moe_Stache_Martes_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mr. Moe Stache
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
+    line: "Se\xF1orita Mizuki, necesito que termine estos reportes para hoy "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xBFYo sola? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mr. Moe Stache
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
+    line: "\xBFVe a alguien m\xE1s aqu\xED? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Eso intentare\u2026 aunque mi cerebro ya present\xF3 su renuncia "
+    voiceClip: {fileID: 0}
+  opciones: []

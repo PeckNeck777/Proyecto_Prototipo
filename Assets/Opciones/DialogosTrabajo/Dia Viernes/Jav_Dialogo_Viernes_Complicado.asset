@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Jav_Dialogo_Viernes_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Jav A.B. Ean
+    portrait: {fileID: 21300000, guid: a0d8dd10698174e428bf6b0b21f7dca9, type: 3}
+    line: "Semana dura\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Lo bueno es que ma\xF1ana me puedo sumergir en mi propia miseria\u2026  "
+    voiceClip: {fileID: 0}
+  - spaeker: Jav A.B. Ean
+    portrait: {fileID: 21300000, guid: a0d8dd10698174e428bf6b0b21f7dca9, type: 3}
+    line: "\xBFQuieres salir para despejarte de eso luego? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Nah\u2026 luego de eso tengo planeado contemplar el abismo\u2026 para
+      luego luchar con el odio que me tengo a mi misma "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Aunque si paso el odio a las 10 pm tendr\xE9 tiempo para terminar y recostarme\u2026
+      pero estoy bien. "
+    voiceClip: {fileID: 0}
+  opciones: []

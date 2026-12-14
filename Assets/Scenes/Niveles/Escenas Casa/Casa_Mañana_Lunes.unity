@@ -919,7 +919,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
+  dialogEstable: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
+  dialogCritico: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
   dialogSecond: {fileID: 11400000, guid: faf06961554722943a43ce799af4f005, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -928,13 +930,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!1001 &84218948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2199,7 +2205,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
+  dialogEstable: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
   dialogSecond: {fileID: 11400000, guid: 4ea9eecca7235c246a6801fb985f2ddd, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -2208,13 +2216,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!4 &221522079 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2794526605632241556, guid: da98436df934c134f9ac93e84185fb84, type: 3}
@@ -2875,6 +2887,9 @@ MonoBehaviour:
   dialogoBadEnding: {fileID: 11400000, guid: 25ba03499c6428f4d91e5af2c6090c28, type: 2}
   dialogoGoodEnding: {fileID: 11400000, guid: 25ba03499c6428f4d91e5af2c6090c28, type: 2}
   dialogAliciaEnding: {fileID: 11400000, guid: 25ba03499c6428f4d91e5af2c6090c28, type: 2}
+  panelBadEnding: {fileID: 1288467942}
+  panelGoodEnding: {fileID: 1288467942}
+  panelTrueEnding: {fileID: 1288467942}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
@@ -3355,7 +3370,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
+  dialogEstable: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
+  dialogCritico: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
   dialogSecond: {fileID: 11400000, guid: a73222c989aee25468ca0e8a25359492, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -3364,13 +3381,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!1001 &313390533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5160,7 +5181,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
+  dialogEstable: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
   dialogSecond: {fileID: 11400000, guid: 5e497b1233052df4c8b02415abae81f8, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -5169,13 +5192,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!1001 &475934907
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6557,7 +6584,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
+  dialogEstable: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
+  dialogCritico: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
   dialogSecond: {fileID: 11400000, guid: b9148783523c8af4cb211384a8f8a67d, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -6566,13 +6595,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!33 &623069517
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -7473,7 +7506,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
+  dialogEstable: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
   dialogSecond: {fileID: 11400000, guid: 95430178cd4dc6d46992a1c7af8d879f, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -7482,13 +7517,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!1 &743507875
 GameObject:
   m_ObjectHideFlags: 0
@@ -10771,7 +10810,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
+  dialogEstable: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
+  dialogCritico: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
   dialogSecond: {fileID: 11400000, guid: ed8f4b71723e9394692adf68317aedc1, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -10780,13 +10821,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!33 &1245618511
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -14517,30 +14562,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 755075721}
     m_Modifications:
-    - target: {fileID: 1146190216698860124, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1089306164}
-    - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: MostrarVoluntad
-      objectReference: {fileID: 0}
-    - target: {fileID: 2678559823679607819, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2678559823679607819, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2678559823679607819, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
+    - target: {fileID: 2033268922264103812, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2088944065}
     - target: {fileID: 2784810120614556820, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -14625,26 +14654,6 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1089306164}
-    - target: {fileID: 4128320627148262367, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: MostrarEnergia
-      objectReference: {fileID: 0}
-    - target: {fileID: 4489491610842687620, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4693623738217941647, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0.7831116
-      objectReference: {fileID: 0}
-    - target: {fileID: 4693623738217941647, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 55.011
-      objectReference: {fileID: 0}
-    - target: {fileID: 4914767157599816896, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_text
-      value: "Lunes|Ma\xF1ana  5 AM"
-      objectReference: {fileID: 0}
     - target: {fileID: 5791905842748215889, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Name
       value: Telefono
@@ -14657,26 +14666,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1089306164}
-    - target: {fileID: 6355256005249303037, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: MostrarMascara
-      objectReference: {fileID: 0}
-    - target: {fileID: 8635233606021903532, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8940258947880126298, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 799667139}
-    - target: {fileID: 8940258947880126298, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ToogleDiario
-      objectReference: {fileID: 0}
-    - target: {fileID: 8940258947880126298, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: DiarioManager, Assembly-CSharp
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16671,7 +16664,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
+  dialogEstable: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
   dialogSecond: {fileID: 11400000, guid: 891d6493e49c4df43a27363cf7dce731, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
@@ -16680,13 +16675,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
-  interacciones: 0
-  interaccionesNecesitadas: 70
-  inter: 0
-  dialogoFinalizar: {fileID: 1288467942}
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!33 &2079260898
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -226357,17 +226356,16 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'C: Abrir/cerrar el telefono
-
-
-    J: Abrir/cerrar el diario
+  m_text: 'TAB: Abrir el telefono para diario y telefono (Stats)
 
 
     E: Interactuar
     y continuar dialogo
 
 
-    WASD: Moverse'
+    WASD: Moverse
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 794c022fdb8a3d448ac24ae3888b2c41, type: 2}
   m_sharedMaterial: {fileID: 953761372807097149, guid: 794c022fdb8a3d448ac24ae3888b2c41, type: 2}

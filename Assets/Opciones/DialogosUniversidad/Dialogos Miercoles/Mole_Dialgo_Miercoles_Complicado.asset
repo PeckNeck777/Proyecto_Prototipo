@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Mole_Dialgo_Miercoles_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
+    line: "\xBFYa hablaste con Alicia? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Eh\u2026 digamos que por ah\xED va la cosa\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
+    line: "Tuviste miedo \xBFNo? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "\xA1Dije que por ah\xED va!  "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Aparte de ciega\u2026 sorda "
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 95ab289553541ba4081123bde8f8e730, type: 3}
+    line: "Nah\u2026 solo te estoy jodiendo "
+    voiceClip: {fileID: 0}
+  opciones: []

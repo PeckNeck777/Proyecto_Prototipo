@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: TrueEnding
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Mizu\u2026 \xBFsabes si est\xE1 encendida mi vida? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Creo\u2026 que la luz indica que s\xED\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Bien! \xA1Hola, mundo! Soy Alicia\u2026 y la guapa que est\xE1 a mi
+      lado es Mizuki. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "\xA1Hey! Pens\xE9 que yo iba a empezar\u2026 (Se aclara la garganta).
+      Pero\u2026 s\xED, soy yo. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Bueno\u2026 hacemos esto para\u2026 supongo que guardar recuerdos bonitos
+      para Alicia. "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Mi doctor dice que mi memoria est\xE1 mejorando, pero nunca est\xE1 de
+      m\xE1s guardar algunos recuerdos\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Es un milagro\u2026 Aunque voy a ser sincera: \xA1es gracias a m\xED y
+      a mi gran memoria que est\xE1 mejorando!"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 2f3893582f74f8c4ca490236bee373c9, type: 3}
+    line: "\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "\xBFQ-Qu\xE9 pasa? "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "Mi amor\u2026 no lo dudo, pero hay que admitir que t\xFA tambi\xE9n tienes
+      problemas de memoria\u2026 y siguen igual desde que estamos juntas. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "\xA1E-ESO NO TIENE NADA QUE VER! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: de1fc3a73ef287c4f84fbc4731a8192a, type: 3}
+    line: "\xBFAh, s\xED? A ver\u2026 entonces\u2026 \xBFQu\xE9 cenamos hace cinco
+      d\xEDas? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: 'Jaque mate. '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Mierda\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "\xA1C-como sea! Si estos\u2026 son recuerdos para ti, supongo que tengo
+      que decir algo\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: (Se aclara la garganta.)
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Ali\u2026 eres\u2026 \xA1Eres lo mejor que me ha pasado! \xBFOK? Tan\u2026
+      tan perfecta\u2026 amable\u2026 tierna y bonita\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: '!!!'
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "C-cuando me abrazas para decirme que todo est\xE1 bien\u2026 incluso despu\xE9s
+      de un d\xEDa malo\u2026 \xA1A veces quisiera tener todos los d\xEDas malos
+      de ahora en adelante para que lo hagas cada noche! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "Y cuando acaricias mi cabello\u2026 y tarareas esa molesta\u2026 pero
+      tierna canci\xF3n para calmar el ruido\u2026 \xA1Es lo mejor! "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6adeb0b2c4a709b468d8e677e00d2424, type: 3}
+    line: "Ay\u2026 Mizuki\u2026 \xBFpodr\xEDas repetirlo? Creo que no escuch\xE9\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "\xA1S\xED lo hiciste! Y\u2026 \xA1y no me pidas que lo repita, no lo har\xE9!
+      Solo\u2026 sujeta mi mano y ya. "
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "Siempre me ha parecido tierno c\xF3mo no puedes decir todas estas cosas
+      frente a los dem\xE1s\u2026 Cuando estamos solas eres b\xE1sicamente un koala
+      que nunca me suelta."
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "\xA1Suficiente, apagar\xE9 esto!"
+    voiceClip: {fileID: 0}
+  - spaeker: Alicia Heimer
+    portrait: {fileID: 21300000, guid: 6d9421e3708ebce40bc4e41701643fa6, type: 3}
+    line: "\xA1Te amo!"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: a4a51d7f25c817e4086813baa863582d, type: 3}
+    line: "T-Tambi\xE9n te amo\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "*Fin de la grabaci\xF3n*"
+    voiceClip: {fileID: 0}
+  opciones: []

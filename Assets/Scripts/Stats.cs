@@ -18,9 +18,9 @@ public enum EstadosAlicia
 public static class Stats 
 {
     //Variables Stats
-    static int energiaMental = 100;
-    static int mascaraSocial = 100;
-    static int voluntadDeVivir = 100;
+    static int energiaMental = 70;
+    static int mascaraSocial = 70;
+    static int voluntadDeVivir = 70;
 
     //Variables Alicia
 

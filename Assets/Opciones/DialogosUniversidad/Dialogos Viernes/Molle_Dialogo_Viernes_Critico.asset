@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Molle_Dialogo_Viernes_Critico
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
+    line: "Hey\u2026 Mizu\u2026 se que no ha sido una buena semana\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: 'Tranquila, ya me acostumbre en cierto modo '
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
+    line: "Bueno\u2026 si sucede algo\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
+    line: "Por favor av\xEDsame, \xBFsi? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Tranquila\u2026 no pasara nada\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 95ab289553541ba4081123bde8f8e730, type: 3}
+    line: "\xBFPromesa? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Promesa\u2026 "
+    voiceClip: {fileID: 0}
+  opciones: []

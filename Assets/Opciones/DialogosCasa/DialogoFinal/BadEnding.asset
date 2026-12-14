@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: BadEnding
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ......
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "\xBFEst\xE1 encendido? Creo\u2026 que s\xED\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "\xA1Hola! Espera\u2026 \xBFdebo empezar con un hola? Esto\u2026 es raro\u2026
+      pero como sea\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Suspira.* '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Para quien sea que est\xE9 viendo esta cinta\u2026 \xA1Soy Mizuki! El
+      apellido\u2026 no importa. Soy Mizuki. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Honestamente, no s\xE9 si deber\xEDa estar grabando esto\u2026 Quiz\xE1s
+      termine convirti\xE9ndose en alguna leyenda urbana o algo as\xED\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Pausa.*'
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "(Susurrando) Carajo\u2026 mierda\u2026 mierda\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "S-solo\u2026 quer\xEDa dejar esto grabado para mis amigos y familiares. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Est\xE1\u2026 Esta semana no ha sido buena. Ni las anteriores\u2026 ni\u2026
+      ni \xFAltimamente, en realidad. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Todo ha estado\u2026 ruidoso. Incluso cuando estoy sola y todo est\xE1
+      en silencio\u2026 el ruido simplemente no se apaga."
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Dej\xE9 de ir al trabajo hace\u2026 dos semanas. Tambi\xE9n a la universidad\u2026
+      (Se aclara la garganta). Escuch\xE9\u2026 escuch\xE9 que Alicia conoci\xF3
+      a alguien m\xE1s\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Pausa.*'
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "\xA1Y est\xE1 bien! Est\xE1\u2026 est\xE1 perfecto\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Mi tel\xE9fono vibraba como loco, pero hace unos d\xEDas dej\xF3 de hacerlo.
+      Quiz\xE1s\u2026 sea mejor as\xED. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Quiz\xE1s fui una cobarde todo este tiempo\u2026 o quiz\xE1s simplemente
+      ya no sab\xEDa qu\xE9 hacer. No lo s\xE9\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Pero\u2026 ya no quiero seguir as\xED\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Dicen que si sigues aqu\xED, aguantando todo, eres una persona fuerte.
+      Je\u2026 no s\xE9 ustedes, pero hay d\xEDas\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Pausa. Con voz quebrada.* '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Hay d\xEDas en los que\u2026 ya no quisiera ser fuerte. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: '*Click*'
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Siempre he tenido miedo de lo que pueda pasar despu\xE9s\u2026 quiz\xE1s
+      me da p\xE1nico que no haya nada\u2026 solo oscuridad."
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Pausa.* '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Solo quer\xEDa disculparme con todos. S\xE9 que no fui la mejor amiga,
+      hija o empleada\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Habr\xE1 mejores\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: '*Pausa.* '
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: c1f9c141462d60744bdc0aa2015c10ae, type: 3}
+    line: "Pero\u2026 si conocen a alguien que no parece estar pasando por un buen
+      momento\u2026 o que siempre dice que todo est\xE1 bien cuando claramente no
+      lo est\xE1\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "No tengan miedo de acercarse. A veces\u2026 escuchar a alguien puede significar
+      mucho m\xE1s de lo que imaginamos. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "P-pero\u2026 creo que eso es todo. "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "Los ver\xE9 del otro lado\u2026 \xA1Perras! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "*Fin de la grabaci\xF3n* "
+    voiceClip: {fileID: 0}
+  opciones: []

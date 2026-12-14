@@ -173,69 +173,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5674880024165545214, guid: ea4b7eba926615b4388e6c163b7297f0, type: 3}
       propertyPath: sceneNum
-      value: 9
+      value: 35
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ea4b7eba926615b4388e6c163b7297f0, type: 3}
---- !u!1 &124724730
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 124724732}
-  - component: {fileID: 124724731}
-  m_Layer: 0
-  m_Name: DialogMan
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &124724731
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 124724730}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e689a0ecff3ef10459d4b86bb4fdcccb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogManager
-  currentDialog: {fileID: 0}
-  currentInDialog: 0
-  currentText: {fileID: 1345241362}
-  textSpeaker: {fileID: 1345241361}
-  spritePortrait: {fileID: 1345241360}
-  dialogCanvas: {fileID: 124724730}
-  audioCharcater: {fileID: 1304351009}
-  optionParent: {fileID: 1345241363}
-  optionPrefb: {fileID: 3994230619391380354, guid: 4eb65e4c60a20654397e8371f7537044, type: 3}
-  playerController: {fileID: 1680849824}
-  phone: {fileID: 874204741}
-  fondo: {fileID: 1220289440}
---- !u!4 &124724732
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 124724730}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.99769, y: -0.54767, z: 6.28317}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!224 &148757530 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4063973431715369514, guid: 2b89a3c29ead8b24995857f91eb0731b, type: 3}
@@ -298,15 +242,26 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 810eda3e0d328c047a2a543c1f0ff613, type: 2}
     - target: {fileID: 3278635250761912909, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
+      propertyPath: energia
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 3278635250761912909, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
+      propertyPath: mascara
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 3278635250761912909, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
       propertyPath: portrait
       value: 
       objectReference: {fileID: 21300000, guid: 50f795ea28ab8ee4296ebe6cec98850f, type: 3}
+    - target: {fileID: 3278635250761912909, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
+      propertyPath: voluntad
+      value: -90
+      objectReference: {fileID: 0}
     - target: {fileID: 3304755312106537256, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
       propertyPath: m_IsTrigger
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 3278635250761912909, guid: bc450817955fe49418c7a2ea7f12509f, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
@@ -338,6 +293,9 @@ MonoBehaviour:
   speakr: Prueba
   canIntercat: 0
   interacted: 0
+  source: {fileID: 0}
+  clip: {fileID: 0}
+  afectaStats: 0
   voluntadDate: 0
   mascaraDate: 0
   energiaDate: 0
@@ -2114,8 +2072,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9d3ccac351c1304d80183ddf8dc10be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AutomaticDialogStarter
-  dialog: {fileID: 11400000, guid: efebbe22d8ed49340a98dc54d980e9a5, type: 2}
-  dialogSecond: {fileID: 11400000, guid: efebbe22d8ed49340a98dc54d980e9a5, type: 2}
+  dialogoBadEnding: {fileID: 0}
+  dialogoGoodEnding: {fileID: 0}
+  dialogAliciaEnding: {fileID: 0}
+  panelBadEnding: {fileID: 0}
+  panelGoodEnding: {fileID: 0}
+  panelTrueEnding: {fileID: 0}
   portrait: {fileID: 21300000, guid: b2ced09482f683442aa936118b4fdf59, type: 3}
   speakr: Lairala
   canIntercat: 0
@@ -2237,6 +2199,9 @@ MonoBehaviour:
   speakr: Prueba
   canIntercat: 0
   interacted: 1
+  source: {fileID: 0}
+  clip: {fileID: 0}
+  afectaStats: 0
   voluntadDate: 0
   mascaraDate: 0
   energiaDate: 0
@@ -2340,6 +2305,9 @@ MonoBehaviour:
   speakr: Prueba
   canIntercat: 0
   interacted: 0
+  source: {fileID: 0}
+  clip: {fileID: 0}
+  afectaStats: 0
   voluntadDate: 0
   mascaraDate: 0
   energiaDate: 0
@@ -2919,6 +2887,95 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 26250b0074bace54c98ee1c7224fe2fc, type: 3}
+--- !u!1001 &2039950189183374750
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: fondo
+      value: 
+      objectReference: {fileID: 1220289440}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: phone
+      value: 
+      objectReference: {fileID: 874204741}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: currentText
+      value: 
+      objectReference: {fileID: 1345241362}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: textSpeaker
+      value: 
+      objectReference: {fileID: 1345241361}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: optionParent
+      value: 
+      objectReference: {fileID: 1345241363}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: audioCharcater
+      value: 
+      objectReference: {fileID: 1304351009}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: spritePortrait
+      value: 
+      objectReference: {fileID: 1345241360}
+    - target: {fileID: 2629493678368299350, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: playerController
+      value: 
+      objectReference: {fileID: 1680849824}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.99769
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.54767
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.28317
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497560218568425862, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249244054401598355, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
+      propertyPath: m_Name
+      value: DialogMan
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f782cf299e3eaf34a940ef54a01ebeaa, type: 3}
 --- !u!224 &2285679791605032097 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2654713436434282226, guid: 6d652478fa4494e488f7a077d6d5d7d5, type: 3}
@@ -4426,6 +4483,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fondo
       objectReference: {fileID: 0}
+    - target: {fileID: 728630615757411702, guid: 5a9197fad02c8d64590cf9638cd05381, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4923,7 +4984,7 @@ SceneRoots:
   - {fileID: 184258994}
   - {fileID: 2095687562}
   - {fileID: 1345241359}
-  - {fileID: 124724732}
+  - {fileID: 2039950189183374750}
   - {fileID: 945228526}
   - {fileID: 1304351010}
   - {fileID: 1439159335}

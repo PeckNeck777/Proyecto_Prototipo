@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Dolores_Dialogo_Miercoles_Critico
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Oye! \xBFMe est\xE1s ignorando? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: No
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "\xA1Pues llevo hablando contigo un buen rato! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Lo s\xE9\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1\xBFY entonces?! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Estoy intentando conservar la poca energ\xEDa que me queda. \xBFPodr\xEDa
+      gastarla en otra persona?"
+    voiceClip: {fileID: 0}
+  opciones: []

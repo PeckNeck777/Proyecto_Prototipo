@@ -25481,8 +25481,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
-  dialogSecond: {fileID: 0}
+  dialogEstable: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
+  dialogSecond: {fileID: 11400000, guid: 13cb4080c4f55fd4d8e952fcce27b533, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
@@ -25490,9 +25492,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!65 &876241064
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -26070,8 +26080,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
-  dialogSecond: {fileID: 0}
+  dialogEstable: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
+  dialogSecond: {fileID: 11400000, guid: 17a3713d5d809fb498fe00ebb8cdc822, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
@@ -26079,9 +26091,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!65 &937133634
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -28189,6 +28209,22 @@ PrefabInstance:
     - target: {fileID: 1842494467152426030, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: MostrarVoluntad
+      objectReference: {fileID: 0}
+    - target: {fileID: 2033268922264103812, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1601570102}
+    - target: {fileID: 2033268922264103812, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SalirJuego
+      objectReference: {fileID: 0}
+    - target: {fileID: 2033268922264103812, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SaveSystemo, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2033268922264103812, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 2784810120614556820, guid: 96395ddef69193d41bf02bf82b6e813f, type: 3}
       propertyPath: m_Pivot.x
@@ -52052,8 +52088,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
-  dialogSecond: {fileID: 0}
+  dialogEstable: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
+  dialogCritico: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
+  dialogSecond: {fileID: 11400000, guid: 4988d41c85516c74b82be37a40588f01, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
@@ -52061,9 +52099,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!65 &1552522538
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -52189,8 +52235,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cdc791bcfc3fcb45b0e6fb45c0aeeab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogStarter
-  dialog: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
-  dialogSecond: {fileID: 0}
+  dialogEstable: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
+  dialogComplicado: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
+  dialogCritico: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
+  dialogSecond: {fileID: 11400000, guid: eec12bf39c062884e992b218a281e9a4, type: 2}
   portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
   speakr: Mizuki
   canIntercat: 0
@@ -52198,9 +52246,17 @@ MonoBehaviour:
   afectaStats: 0
   source: {fileID: 0}
   clip: {fileID: 0}
-  voluntad: 0
-  mascara: 0
-  energia: 0
+  diarioManager: {fileID: 0}
+  phoneUI: {fileID: 0}
+  energiaEstable: 0
+  mascaraEstable: 0
+  voluntadEstable: 0
+  energiaComplicada: 0
+  mascaraComplicada: 0
+  voluntadComplicada: 0
+  energiaCritica: 0
+  mascaraCritica: 0
+  voluntadCritica: 0
 --- !u!65 &1558791550
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -67486,10 +67542,114 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 649204025423662786, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 649204025423662786, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
+      objectReference: {fileID: 0}
     - target: {fileID: 655952012652459255, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: camara
       value: 
       objectReference: {fileID: 2059546342}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogCritico
+      value: 
+      objectReference: {fileID: 11400000, guid: 2d38b6733210e0b48abfb1d561febbc4, type: 2}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogEstable
+      value: 
+      objectReference: {fileID: 11400000, guid: b48ca88071967aa4b8dac91dca4f1261, type: 2}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaEstable
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraEstable
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadEstable
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogComplicado
+      value: 
+      objectReference: {fileID: 11400000, guid: a12757ce565feb645bb70217a18e7d23, type: 2}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaComplicada
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraComplicada
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 858550120779665006, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadComplicada
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogCritico
+      value: 
+      objectReference: {fileID: 11400000, guid: 29e934109af6514458dc3e8d8b9f2dab, type: 2}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogEstable
+      value: 
+      objectReference: {fileID: 11400000, guid: 17c715bfdf7886c4c96174eead338566, type: 2}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaCritica
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaEstable
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraCritica
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraEstable
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadCritica
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadEstable
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogComplicado
+      value: 
+      objectReference: {fileID: 11400000, guid: 0a02ffc1d758225458ca7f20881efc78, type: 2}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaComplicada
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraComplicada
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 890231637250110498, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadComplicada
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 928652681314232661, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: m_Name
       value: TriggerDialogos
@@ -67501,6 +67661,14 @@ PrefabInstance:
     - target: {fileID: 2293417654275945595, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: m_PlayOnAwake
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2450681138192908543, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2450681138192908543, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 2959476023326387329, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: m_LocalPosition.x
@@ -67546,6 +67714,22 @@ PrefabInstance:
       propertyPath: camara
       value: 
       objectReference: {fileID: 2059546342}
+    - target: {fileID: 4401420355210533504, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4401420355210533504, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4695636692618507806, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4695636692618507806, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
+      objectReference: {fileID: 0}
     - target: {fileID: 5669765589860767843, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: camara
       value: 
@@ -67554,6 +67738,74 @@ PrefabInstance:
       propertyPath: camara
       value: 
       objectReference: {fileID: 2059546342}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaNoDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraNoDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987029820778512540, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadNoDate
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogCritico
+      value: 
+      objectReference: {fileID: 11400000, guid: a7b2aa02d36027340854435541f4b2d9, type: 2}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogEstable
+      value: 
+      objectReference: {fileID: 11400000, guid: 5e3049f4c78c8c94890c5562e2a764ce, type: 2}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaEstable
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraEstable
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadEstable
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogComplicado
+      value: 
+      objectReference: {fileID: 11400000, guid: 19fe68b7bdf136e4ba020db58969dad4, type: 2}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaComplicada
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7612097960888419824, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraComplicada
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 7638888371222671684, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: m_PlayOnAwake
       value: 0
@@ -67566,9 +67818,65 @@ PrefabInstance:
       propertyPath: m_PlayOnAwake
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogCritico
+      value: 
+      objectReference: {fileID: 11400000, guid: ce64211a3bf411b49926a3a2b6849f2c, type: 2}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogEstable
+      value: 
+      objectReference: {fileID: 11400000, guid: 77045295608ba7b4c86e92d6f2d0ea2a, type: 2}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaCritica
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaEstable
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraEstable
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadCritica
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadEstable
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: dialogComplicado
+      value: 
+      objectReference: {fileID: 11400000, guid: 5249c872ef46c21449d7611076a912ad, type: 2}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: energiaComplicada
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: mascaraComplicada
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8633405193575165953, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: voluntadComplicada
+      value: -10
+      objectReference: {fileID: 0}
     - target: {fileID: 8846908847183405927, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
       propertyPath: m_FlipX
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9161442679743567684, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 9161442679743567684, guid: 116c1c512320e5b48b9b0c2c45111c62, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Moe_Dialogo_Jueves_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Mr. Moe Stache
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
+    line: "Se\xF1orita Mizuki, espero que ya casi tenga el reporte semanal "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Ya casi\u2026 lo tendr\xE1 ma\xF1ana "
+    voiceClip: {fileID: 0}
+  - spaeker: Mr. Moe Stache
+    portrait: {fileID: 21300000, guid: 12b97242171b03b458aa471638943687, type: 3}
+    line: "Y espero que est\xE9 impecable"
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "Lo estar\xE1\u2026 solo tendr\xE1 ciertas l\xE1grimas de arrepentimiento  "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 097c3e7150e443546afca38d480c44a0, type: 3}
+    line: "No realmente\u2026 hace tiempo que no puedo ni llorar"
+    voiceClip: {fileID: 0}
+  opciones: []

@@ -20,7 +20,7 @@ MonoBehaviour:
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Mirando la luz fr\xEDa..."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 9ba571fcf7c960c43ae84ca76da44dc1, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "En la ma\xF1ana me preguntaba cu\xE1nto tardar\xEDa un cuerpo en descomponerse
@@ -30,10 +30,10 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Ahora solo me pregunto si yo me acomodar\xEDa bien hecha un ovillo entre
       las repisas."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 1d1f59ed3c9b21c4e83870a4b9e04af7, type: 3}
   - spaeker: Mizuki
     portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
     line: "Ser\xEDa tan pac\xEDfico... congelarme en silencio hasta que la cabeza
       me deje de doler."
-    voiceClip: {fileID: 0}
+    voiceClip: {fileID: 8300000, guid: 0aa7fb0a1f3eab14d8c2fac8b3b797af, type: 3}
   opciones: []

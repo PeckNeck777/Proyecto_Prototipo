@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Dolores_Dialogo_Miercoles_Complicado
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "Escuch\xE9 que \xFAltimamente est\xE1s teniendo problemas con tus compa\xF1eros\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Y yo escuch\xE9 que usted tiene problemas para cerrar la boca"
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Solo intento mantenerme informada! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: "Claro\u2026 alg\xFAn d\xEDa deber\xEDa intentar informarse sobre c\xF3mo
+      dejar de ser una metiche. "
+    voiceClip: {fileID: 0}
+  - spaeker: Dolores D. Cabeza
+    portrait: {fileID: 21300000, guid: 073630ff4666c1e498a69c0a5070e856, type: 3}
+    line: "\xA1Ni\xF1a insolente! "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 081a82f6cf8625340856c2eed773e858, type: 3}
+    line: 'Vieja bruja '
+    voiceClip: {fileID: 0}
+  opciones: []

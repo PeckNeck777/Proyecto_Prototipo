@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b96955713899042b7125f4d9066314, type: 3}
+  m_Name: Molle_Dia_Critico
+  m_EditorClassIdentifier: Assembly-CSharp::Dialog
+  conversation:
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: ...
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
+    line: "Pero\u2026 \xBFQu\xE9 rayos te pasa? "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 5660c283f3e02c147a8d98b0e2cb7c3a, type: 3}
+    line: "No mucho\u2026 ya sabes\u2026 un poco de todo y de querer morir "
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 0bcca55bef5f29f468f2f9c21a52c01c, type: 3}
+    line: "Mizu\u2026 ya sabes que no me gusta que digas eso\u2026 "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: deb2d15f9bfc0604397df67af4ffdc4b, type: 3}
+    line: "Lo s\xE9\u2026 lo siento solo\u2026 ha sido un d\xEDa dif\xEDcil\u2026"
+    voiceClip: {fileID: 0}
+  - spaeker: Molle S. Ight
+    portrait: {fileID: 21300000, guid: 7ea8a27b405727e4ca305aa983af6fb4, type: 3}
+    line: "Bueno\u2026 sabes que aqui me tienes cuando quieras "
+    voiceClip: {fileID: 0}
+  - spaeker: Mizuki
+    portrait: {fileID: 21300000, guid: 549100681f2e7554987e90d7958df70c, type: 3}
+    line: "Lo s\xE9\u2026 quiz\xE1s lo haga\u2026 la pr\xF3xima vez. "
+    voiceClip: {fileID: 0}
+  opciones: []

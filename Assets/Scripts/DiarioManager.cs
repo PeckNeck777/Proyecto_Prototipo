@@ -54,6 +54,12 @@ public class DiarioManager : MonoBehaviour
        
 
     }
+
+    public void CerrarDiario()
+    {
+        diaroGeneral.SetActive(false);
+        entriesDiario.SetActive(false);
+    }
     public void CambiarPaginaBoton()
     {
         CambioPagina(paginaActual);

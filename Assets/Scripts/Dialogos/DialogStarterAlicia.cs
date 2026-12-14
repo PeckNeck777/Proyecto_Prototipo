@@ -25,6 +25,10 @@ public class DialogStarterAlicia : MonoBehaviour
     AudioClip clip;
     [SerializeField]
     bool afectaStats;
+    [SerializeField]
+    DiarioManager diarioManager;
+    [SerializeField]
+    PhoneUI phoneUI;
 
     [SerializeField]
     int voluntadDate = 0;
@@ -45,6 +49,8 @@ public class DialogStarterAlicia : MonoBehaviour
     private void Start()
     {
         interact = InputSystem.actions.FindAction("Interact");
+        phoneUI = FindFirstObjectByType<PhoneUI>();
+        diarioManager = FindFirstObjectByType<DiarioManager>();
     }
 
 
@@ -56,6 +62,8 @@ public class DialogStarterAlicia : MonoBehaviour
             {
                 if (interact.WasPressedThisFrame())
                 {
+                    phoneUI.CerrarTelefono();
+                    diarioManager.CerrarDiario();
                     Dialog dialogoAEjectuar = DialogoEjecutado();
 
                     if(interacted && dialogoAEjectuar != null)
@@ -121,6 +129,8 @@ public class DialogStarterAlicia : MonoBehaviour
             DialogManager.instance.SetText("Press E to interact");
             DialogManager.instance.SetSpeaker(speakr);
             DialogManager.instance.SetPortrait(portrait);
+            phoneUI.CerrarTelefono();
+            diarioManager.CerrarDiario();
             canIntercat = true;
 
         }

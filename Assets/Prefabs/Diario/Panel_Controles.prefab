@@ -10121,7 +10121,9 @@ MonoBehaviour:
     y continuar dialogo
 
 
-    WASD: Moverse'
+    WASD: Moverse
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 794c022fdb8a3d448ac24ae3888b2c41, type: 2}
   m_sharedMaterial: {fileID: 953761372807097149, guid: 794c022fdb8a3d448ac24ae3888b2c41, type: 2}
